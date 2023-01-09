@@ -1,5 +1,5 @@
 - [Wiki Index](https://github.com/Manu098vm/Tera-Finder/wiki#general)
-- [General Guide](https://github.com/Manu098vm/Tera-Finder/wiki#general)
+- [General Guide](https://github.com/Manu098vm/Tera-Finder/wiki/General-Guide)
    * [Download](https://github.com/Manu098vm/Tera-Finder/wiki/Downloads)
    * [Standalone Launcher](https://github.com/Manu098vm/Tera-Finder/wiki/Standalone-Launcher)
    * [PKHeX Plugin](https://github.com/Manu098vm/Tera-Finder/wiki/PKHeX-Plugin)
