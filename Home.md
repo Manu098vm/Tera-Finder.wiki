@@ -3,7 +3,11 @@ This is a PKHeX.Core based program that allows to view, edit and calculate Raids
 Both a standalone program and a PKHeX Plugin are available for use.
 
 ## Overview
-Raids in Scarlet & Violet are determined by a 32bit RNG seed, which the game uses to generate Pokémon details/stats and Raid Rewards based on its internal Encounter/Reward tables. This tool allows users to calculate the results from given rng seeds, and eventually edit those seeds. This means only legal edits are allowed. As such, users won't be able to create illegal/shiny locked Raids.
+Raids in Scarlet & Violet are determined by a 32bit RNG seed, which the game uses to generate Pokémon details/stats and Raid Rewards based on its internal Encounter/Reward tables. 
+
+This tool allows users to calculate the results from given rng seeds, and eventually edit those seeds. 
+
+This means only legal edits are allowed. As such, users won't be able to create illegal/shiny locked Raids.
 
 ## Features:
 * Import Poké Portal News in Zip/Folder formats
