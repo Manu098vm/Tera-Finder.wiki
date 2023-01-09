@@ -1,5 +1,3 @@
-# Features
-
 - [Raid Viewer/Editor]()
 - [Raid Calculator]()
 - [Reward Calculator]()
