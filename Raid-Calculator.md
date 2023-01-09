@@ -5,7 +5,7 @@ This feature serves to calculate Raid encounters based on wanted filters. This a
 **ONLY LEGAL RAIDS WILL BE COMPUTED!**
 
 ### Fields Explaination:
-**Seed** - The starting point of the RNG computations the program will do. It doesn't really matter what the starting seed is. By default, the Calculator use the seed set for the first den in the save file. There are a total of 4,294,967,296 seeds possible.
+**Seed** - The starting point of the RNG computations the program will do. It doesn't really matter what the starting seed is. By default, the Calculator uses the seed set for the first den in the save file. There are a total of 4,294,967,296 seeds possible.
 
 **Max Calcs** - The amount of computations the program will do. The maximum amount is 4294967295, to scan all the possible seeds. The computation time increases as the amount of Max Calcs increases. The computation time depends on the users' CPU.
 
