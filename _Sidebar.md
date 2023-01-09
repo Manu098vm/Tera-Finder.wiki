@@ -9,6 +9,6 @@
    * [Reward Calculator]()
    * [Seed Checker]()
    * [Raid Event/News Importer]()
-   * [Flags Editor]()
+   * [Game Flags Editor]()
    * [Generate Legal PK9]()
 - [Troubleshooting](https://github.com/Manu098vm/Tera-Finder/wiki#troubleshooting)
