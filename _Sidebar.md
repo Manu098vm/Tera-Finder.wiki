@@ -2,7 +2,7 @@
    * [Download](https://github.com/Manu098vm/Tera-Finder/wiki/Downloads)
    * [Standalone Launcher](https://github.com/Manu098vm/Tera-Finder/wiki/Standalone-Launcher)
    * [PKHeX Plugin](https://github.com/Manu098vm/Tera-Finder/wiki/PKHeX-Plugin)
-- [Features](https://github.com/Manu098vm/Tera-Finder/wiki#general)
+- [Features](https://github.com/Manu098vm/Tera-Finder/wiki/Features)
    * [Raid Viewer/Editor]()
    * [Raid Calculator]()
    * [Reward Calculator]()
