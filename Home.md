@@ -1,4 +1,4 @@
-# Tera Finder
+# Tera Finder Wiki (under construction!)
 This is a PKHeX.Core based program that allows to view, edit and calculate seeds for SV Raids. This is the spiritual sequel of my [SVXoroCalc](https://github.com/Manu098vm/SVResearches).
 Both a standalone program and a PKHeX Plugin are available for use.
 
