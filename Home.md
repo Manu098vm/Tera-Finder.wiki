@@ -1,9 +1,9 @@
 # Tera Finder Wiki (under construction!)
-This is a PKHeX.Core based program that allows to view, edit and calculate seeds for SV Raids. This is the spiritual sequel of my [SVXoroCalc](https://github.com/Manu098vm/SVResearches).
+This is a PKHeX.Core based program that allows to view, edit and calculate Raids for Scarlet & Violet. This is the spiritual sequel of my [SVXoroCalc](https://github.com/Manu098vm/SVResearches).
 Both a standalone program and a PKHeX Plugin are available for use.
 
 ## Overview
-
+Raids in Scarlet & Violet are determined by a 32bit RNG seed, which the game uses to generate Pokémon details/stats and Raid Rewards based on its internal Encounter/Reward tables. This tool allows users to calculate the results from given rng seeds, and eventually edit those seeds. This means only legal edits are allowed. As such, users won't be able to create illegal/shiny locked Raids.
 
 ## Features:
 * Import Poké Portal News in Zip/Folder formats
@@ -24,6 +24,12 @@ Powered by [PKHeX](https://github.com/kwsch/PKHeX) and [pkNX](https://github.com
 
 **The Plugins do not show up on the latest PKHeX release**
 - The Tera Finder Plugin currently only works on .NET 6 PKHeX builds. Please refer to the [plugin page](https://github.com/Manu098vm/Tera-Finder/wiki/PKHeX-Plugin) for more information.
+
+**The Calculator does not show up any results**
+
+There can be mainly two causes:
+1. Ensure the encounter you want is feasable. Not all the Pokémon can be encountered in either Scarlet or Violet, as well as not all the Pokémon can be encountered in any Stars tier. Determined Encounters also have specifics Rewards. Not all the combinations are possible. Moreover, when users complete the Game, they will be locked out of 1-Star and 2-Star Raids. Meaning they can not encounter Tier1-2 Species anymore. I suggest [this Serebii Page](https://www.serebii.net/scarletviolet/teraraidbattles/1star.shtml) to check what encounters are available within the games.
+2. Increase the amount of `Max Calcs`. This is the number of results that the program will process. Your result might require an higher amount of calculations. This will require more time.
 
 **The Seed Checker fails to calculate a seed for a Pokémon caught during the latest Raid Event**
 - If you're using the Standalone Launcher, you need to replace the PKHeX.Core.dll with the updated one. You can find find that by building the latest commit from the [PKHeX source code](https://github.com/kwsch/PKHeX).
