@@ -39,3 +39,6 @@ There can be mainly two causes:
 - If you're using the Standalone Launcher, you need to replace the PKHeX.Core.dll with the updated one. You can find find that by building the latest commit from the [PKHeX source code](https://github.com/kwsch/PKHeX).
 - If you're using the PKHeX Plugin, you need to update PKHeX to the latest commit. You can do that by building the latest commit from the [PKHeX source code](https://github.com/kwsch/PKHeX). 
 
+
+**When using the Raid/Rewards Calculators the PC slows down and the CPU usage skyrockets to 100%**
+The program is designed to use all the available power your CPU has in order to calculate results as fast as possible. Don't run the Seed searches if you need to run other programs that requires a substantial amount of CPU power.
