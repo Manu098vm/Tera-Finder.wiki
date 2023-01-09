@@ -1,0 +1,27 @@
+This feature serves to calculate Raid encounters based on wanted filters. This allows users to inject seeds to encounter wanted Tera Raids and to generate PK9 with wanted Pokémon details. This can not be used for legit RNG Manipulations. Daily seeds are generated through crypto secure RNG, hence the advances can not be predicted.
+
+![immagine](https://user-images.githubusercontent.com/52102823/211337079-a48f16b9-bd4f-40a1-9381-4c646635be05.png)
+
+**ONLY LEGAL RAIDS WILL BE COMPUTED!**
+
+### Fields Explaination:
+**Seed** - The starting point of the RNG computations the program will do. It doesn't really matter what the starting seed is. By default, the Calculator use the seed set for the first den in the save file. There are a total of 4,294,967,296 seeds possible.
+
+**Max Calcs** - The amount of computations the program will do. The maximum amount is 4294967295, to scan all the possible seeds. The computation time increases as the amount of Max Calcs increases. The computation time depends on the users' CPU.
+
+**Content** - The Raid Content Type. Different Content Types have different encounter tables. Standard is for 1-5 Stars raids from the base Game. Black is for 6 Stars raids from the base game. Event is for 1-5 Stars raids from Raid Events/Poké Portal News. Event-Mighty is for Unrivaled 7 Stars Raids from Raid Events/Poké Portal News.
+
+**Show All Results** - If disabled, stop the search after the first result that matches the filters. Ignored if no filter is set.
+
+**Game Info** - Save File infos. The encounters can be different based on those infos. Particularly, the Game Version and the Game Progress differentiate the species available. TID and SID will determine PID mutations for Shinyness. If a Save File is loaded into the program, those fields are filled with data from the Save File itself and can not be modified. If no Save File is loaded, users can edit the Game Info fields at their will.
+
+**Filters** - Pretty self explainatory. Users must have to set filters based on the wanted Result they want. EC serves for Tandemouse and Dunsparce form determination upon their evolution. The `EC % 100 = 0` option will make them to evolve into Maushold Family-Of-Three and Dudunsparce Three-Segment.
+
+### How To:
+1. Set the `Max Calcs` to an amount you feel confident to. As said, the waiting times for calculations will be higher depending on that amount, on the other hand an higher amount will increase the chance to find the wanted results.
+2. Set the Filters for the results you want.
+3. Click **Search**.
+4. If the computations take too much time, you can stop the process by clicking `Stop`. This will show up the results computed until that point (if any).
+5. Once the results are found, you have few options. Select a result and right to show them.
+   * **View Rewards** - Shows the item rewards the Raid will generate.
+   * **Save All Results as TXT** - 
