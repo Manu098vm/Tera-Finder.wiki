@@ -29,3 +29,6 @@ This feature serves to calculate Raid encounters based on wanted filters. This a
    * **Save Selected Result as PK9** - Same as the name. Check the [Generate Legal PK9 Page](https://github.com/Manu098vm/Tera-Finder/wiki/) for more informations.
    * **Send Selected Result to PKM Editor** - (**Only available with the PKHeX Plugin Version**) Generates a PK9 and send it to the PKHeX Editor Viewer. Check the [Generate Legal PK9 Page](https://github.com/Manu098vm/Tera-Finder/wiki/) for more informations.
    * **Send Selected Result to Raid Editor** - Set the current Tera Raid Editor entry to the selected Raid. Check the [Raid Viewer & Editor Page](https://github.com/Manu098vm/Tera-Finder/wiki/Raid-Viewer-&-Editor) for more informations.
+
+### Notes:
+- Event Data is Loaded from the save file. If no valid event data is detected, the tool can not generate Raid Event Data. This impact both standard Events and Mighty Events. Users can eventually import Raid Events (known as [Poké Portal News](https://projectpokemon.org/home/search/?q=Pok%C3%A9%20Portal%20Event&quick=1&type=downloads_file&nodes=223)) with the [News Importer]().
