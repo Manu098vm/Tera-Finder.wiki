@@ -9,17 +9,16 @@ This tool allows users to calculate the results from given rng seeds, and eventu
 
 This means only legal edits are allowed. As such, users won't be able to create illegal/shiny locked Raids.
 
-## Features:
-* Import Poké Portal News in Zip/Folder formats
-* Check & Edit Raids from a Save File
-* Reverse a Pokémon into its origin Seed to check legality
-* Calculate an RNG seeds that results in a Pokémon with given details
-* Calculate an RNG seeds that results in wanted rewards
-* Generate Legal PK9 files from Raid searches
-* Edit Tera Raid related Game Progress/Caught Flags
-* Supports localized languages
-
-Powered by [PKHeX](https://github.com/kwsch/PKHeX) and [pkNX](https://github.com/kwsch/pkNX).
+## Features and Guides:
+* [Initial Setup](https://github.com/Manu098vm/Tera-Finder/wiki/General-Guide)
+* [Import Poké Portal News in Zip/Folder formats](https://github.com/Manu098vm/Tera-Finder/wiki/Raid-Event---Pok%C3%A9-Portal-News-Importer)
+* [View & Edit Raids from a Save File](https://github.com/Manu098vm/Tera-Finder/wiki/Raid-Viewer-&-Editor)
+* [Reverse a Pokémon into its origin Seed to check legality](https://github.com/Manu098vm/Tera-Finder/wiki/Seed-Checker)
+* [Calculate RNG seeds that results in a Pokémon with given details](https://github.com/Manu098vm/Tera-Finder/wiki/Raid-Calculator)
+* [Calculate RNG seeds that results in a Raid with wanted rewards](https://github.com/Manu098vm/Tera-Finder/wiki/Reward-Calculator)
+* [Generate Legal PK9 files from Raid searches](https://github.com/Manu098vm/Tera-Finder/wiki/How-to-generate-Legal-PK9-Pok%C3%A9mon-from-Tera-Raids)
+* [Edit Tera Raid related Game Progress/Caught Flags](https://github.com/Manu098vm/Tera-Finder/wiki/Game-Flags-Editor)
+* [Supports localized languages](https://github.com/Manu098vm/Tera-Finder/wiki/General-Guide#about-the-localizations)
 
 ## Troubleshooting
 ### **The Launcher does not start**
