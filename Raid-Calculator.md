@@ -32,3 +32,4 @@ This feature serves to calculate Raid encounters based on wanted filters. This a
 
 ### Notes:
 - Event Data is Loaded from the save file. If no valid event data is detected, the tool can not generate Raid Event Data. This impact both standard Events and Mighty Events. Users can eventually import Raid Events (known as [Poké Portal News](https://projectpokemon.org/home/search/?q=Pok%C3%A9%20Portal%20Event&quick=1&type=downloads_file&nodes=223)) with the [News Importer]().
+- The program is designed to use all the available power your CPU has in order to calculate results as fast as possible. Don't run the Seed searches if you need to run other programs that requires a substantial amount of CPU power.
