@@ -1,3 +1,4 @@
+- [Wiki Index](https://github.com/Manu098vm/Tera-Finder/wiki#general)
 - [General Guide](https://github.com/Manu098vm/Tera-Finder/wiki#general)
    * [Download](https://github.com/Manu098vm/Tera-Finder/wiki/Downloads)
    * [Standalone Launcher](https://github.com/Manu098vm/Tera-Finder/wiki/Standalone-Launcher)
