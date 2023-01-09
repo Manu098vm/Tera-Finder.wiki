@@ -22,7 +22,7 @@ This feature serves to calculate Raid encounters based on wanted filters. This a
 2. Set the Filters for the results you want.
 3. Click **Search**.
 4. If the computations take too much time, you can stop the process by clicking `Stop`. This will show up the results computed until that point (if any).
-5. Once the results are found, you have few options. Select a result and right to show them.
+5. Once the results are found, you have few options. Select a result and right click to show them.
    * **View Rewards** - Shows the item rewards the Raid will generate.
    * **Save All Results as TXT** - Save the whole result table as a TXT file.
    * **Save Selected Results as TXT** - Save only the selected rows as a TXT file.
