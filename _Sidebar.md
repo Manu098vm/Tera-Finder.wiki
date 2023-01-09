@@ -8,7 +8,7 @@
    * [Raid Calculator](https://github.com/Manu098vm/Tera-Finder/wiki/Raid-Calculator)
    * [Reward Calculator](https://github.com/Manu098vm/Tera-Finder/wiki/Reward-Calculator)
    * [Seed Checker](https://github.com/Manu098vm/Tera-Finder/wiki/Seed-Checker)
-   * [Raid Event/News Importer]()
+   * [Raid Event/News Importer](https://github.com/Manu098vm/Tera-Finder/wiki/Raid-Event---Pok%C3%A9-Portal-News-Importer)
    * [Game Flags Editor](https://github.com/Manu098vm/Tera-Finder/wiki/Game-Flags-Editor)
    * [Generate Legal PK9]()
 - [Troubleshooting](https://github.com/Manu098vm/Tera-Finder/wiki#troubleshooting)
