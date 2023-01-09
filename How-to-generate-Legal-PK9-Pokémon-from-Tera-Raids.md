@@ -10,4 +10,4 @@ Pokémon from Tera Raids can be tricky to be generated in PKHeX. Due to the algh
 5. Select the the result you want.
 6. Right Click it.
 7. Click on `Save Selected Result as PK9`. A legal PK9 file will be generated and can be saved in any location. The file can be imported in PKHeX, or it can be used to request the Pokémon through trade sysbots.
-   * If using the PKHeX Plugin users can also use the `Send Selected Result to PKM Editor`. This will make the wanted Pokémon to appear in the main PKHeX window, ready to be set in any box.
+   * If using the PKHeX Plugin users can also use the `Send Selected Result to PKM Editor` option. This will make the wanted Pokémon to appear in the main PKHeX window, ready to be set in any box.
