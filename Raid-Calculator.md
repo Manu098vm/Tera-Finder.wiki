@@ -24,4 +24,8 @@ This feature serves to calculate Raid encounters based on wanted filters. This a
 4. If the computations take too much time, you can stop the process by clicking `Stop`. This will show up the results computed until that point (if any).
 5. Once the results are found, you have few options. Select a result and right to show them.
    * **View Rewards** - Shows the item rewards the Raid will generate.
-   * **Save All Results as TXT** - 
+   * **Save All Results as TXT** - Save the whole result table as a TXT file.
+   * **Save Selected Results as TXT** - Save only the selected rows as a TXT file.
+   * **Save Selected Result as PK9** - Same as the name. Check the [Generate Legal PK9 Page](https://github.com/Manu098vm/Tera-Finder/wiki/) for more informations.
+   * **Send Selected Result to PKM Editor** - (**Only available with the PKHeX Plugin Version**) Generates a PK9 and send it to the PKHeX Editor Viewer. Check the [Generate Legal PK9 Page](https://github.com/Manu098vm/Tera-Finder/wiki/) for more informations.
+   * **Send Selected Result to Raid Editor** - Set the current Tera Raid Editor entry to the selected Raid. Check the [Raid Viewer & Editor Page](https://github.com/Manu098vm/Tera-Finder/wiki/Raid-Viewer-&-Editor) for more informations.
