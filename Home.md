@@ -22,7 +22,7 @@ This means only legal edits are allowed. As such, users won't be able to create 
 Powered by [PKHeX](https://github.com/kwsch/PKHeX) and [pkNX](https://github.com/kwsch/pkNX).
 
 ## Troubleshooting
-**The Launcher does not start**
+### **The Launcher does not start**
 1. Ensure to have the latest .NET Runtime 6.0 and NET Desktop Runtime 6.0. You can download both from [Here](https://dotnet.microsoft.com/en-us/download/dotnet/6.0). 
 2. Launching the app from inside the zip might not work correctly. Please extract the files in a proper folder before launching the exe.
 
