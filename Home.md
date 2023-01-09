@@ -1,4 +1,4 @@
-# Tera Finder Wiki (under construction!)
+# Tera Finder Wiki
 This is a PKHeX.Core based program that allows to view, edit and calculate Raids for Scarlet & Violet. This is the spiritual sequel of my [SVXoroCalc](https://github.com/Manu098vm/SVResearches).
 Both a standalone program and a PKHeX Plugin are available for use.
 
