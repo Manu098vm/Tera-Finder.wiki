@@ -1,6 +1,6 @@
 Pokémon from Tera Raids can be tricky to be generated in PKHeX. Due to the alghorithm used, they all have strict PID-IV-Stats correlations.
 
-### Preparations:
+### How To:
 1. Use the [General Guide](https://github.com/Manu098vm/Tera-Finder/wiki/General-Guide) to download and launch Tera Finder.
 2. Eventually load a Save File into Tera Finder (or into PKHeX if using the Plugin). This will make the generated Pokémon to have the Trainer Details from the Save File.
 3. Launch the Raid Calculator.
