@@ -15,7 +15,7 @@ This feature serves to calculate Raid encounters based on wanted filters. This a
 
 **Game Info** - Save File infos. The encounters can be different based on those infos. Particularly, the Game Version and the Game Progress differentiate the species available. TID and SID will determine PID mutations for Shinyness. If a Save File is loaded into the program, those fields are filled with data from the Save File itself and can not be modified. If no Save File is loaded, users can edit the Game Info fields at their will.
 
-**Filters** - Pretty self explainatory. Users must have to set filters based on the wanted Result they want. EC serves for Tandemouse and Dunsparce form determination upon their evolution. The `EC % 100 = 0` option will make them to evolve into Maushold Family-Of-Three and Dudunsparce Three-Segment.
+**Filters** - Pretty self explainatory. Users must set filters based on the wanted Result they want. EC serves for Tandemouse and Dunsparce form determination upon their evolution. The `EC % 100 = 0` option will make them to evolve into Maushold Family-Of-Three and Dudunsparce Three-Segment.
 
 ### How To:
 1. Set the `Max Calcs` to an amount you feel confident to. As said, the waiting times for calculations will be higher depending on that amount, on the other hand an higher amount will increase the chance to find the wanted results.
