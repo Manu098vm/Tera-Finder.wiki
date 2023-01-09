@@ -6,7 +6,7 @@
 - [Features](https://github.com/Manu098vm/Tera-Finder/wiki/Features)
    * [Raid Viewer/Editor](https://github.com/Manu098vm/Tera-Finder/wiki/Raid-Viewer-&-Editor)
    * [Raid Calculator](https://github.com/Manu098vm/Tera-Finder/wiki/Raid-Calculator)
-   * [Reward Calculator]()
+   * [Reward Calculator](https://github.com/Manu098vm/Tera-Finder/wiki/Reward-Calculator)
    * [Seed Checker]()
    * [Raid Event/News Importer]()
    * [Game Flags Editor]()
