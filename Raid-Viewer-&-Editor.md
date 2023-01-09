@@ -1,5 +1,5 @@
 This feature requires a valid Scarlet or Violet save file to be loaded into the program. 
-The window allows users to locate all the raids available in the save file, and eventually edit the seeds to get wanted encounters/rewards.
+The window allows users to locate all the raids available in the save file, and eventually edit the seeds/contents to get wanted encounters/rewards.
 
 ![immagine](https://user-images.githubusercontent.com/52102823/211328413-ec67c50b-d26c-4afa-ac17-c1ea4a3bb9d8.png)
 
@@ -10,7 +10,7 @@ The window allows users to locate all the raids available in the save file, and 
 ### How To:
 1. Load the game on your console, save in-game and export the save file with any save manager.
 2. Users can calculate Seeds with the [Raid Calculator]() or the [Reward Calculator]().
-3. Once the wanted seeds are set, close the Tera Raid Editor window and Export your edited save file.
+3. Once the wanted seeds/contents are set, close the Tera Raid Editor window and Export your edited save file.
 
 
 ### Notes
