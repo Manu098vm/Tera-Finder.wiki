@@ -23,7 +23,7 @@ Powered by [PKHeX](https://github.com/kwsch/PKHeX) and [pkNX](https://github.com
 
 ## Troubleshooting
 ### **The Launcher does not start**
-1. Ensure to have the latest .NET Runtime 6.0 and NET Desktop Runtime 6.0. You can download both from [Here](https://dotnet.microsoft.com/en-us/download/dotnet/6.0). 
+1. Ensure to have the latest NET Desktop Runtime 6.0. You can download it from [Here](https://dotnet.microsoft.com/en-us/download/dotnet/6.0). 
 2. Launching the app from inside the zip might not work correctly. Please extract the files in a proper folder before launching the exe.
 3. Launching the app from a Cloud folder might not work correctly.
 
