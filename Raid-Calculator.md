@@ -26,10 +26,10 @@ This feature serves to calculate Raid encounters based on wanted filters. This a
    * **View Rewards** - Shows the item rewards the Raid will generate.
    * **Save All Results as TXT** - Save the whole result table as a TXT file.
    * **Save Selected Results as TXT** - Save only the selected rows as a TXT file.
-   * **Save Selected Result as PK9** - Same as the name. Check the [Generate Legal PK9 Page](https://github.com/Manu098vm/Tera-Finder/wiki/) for more informations.
-   * **Send Selected Result to PKM Editor** - (**Only available with the PKHeX Plugin Version**) Generates a PK9 and send it to the PKHeX Editor Viewer. Check the [Generate Legal PK9 Page](https://github.com/Manu098vm/Tera-Finder/wiki/) for more informations.
+   * **Save Selected Result as PK9** - Same as the name. Check the [Generate Legal PK9 Page](https://github.com/Manu098vm/Tera-Finder/wiki/How-to-generate-Legal-PK9-Pok%C3%A9mon-from-Tera-Raids) for more informations.
+   * **Send Selected Result to PKM Editor** - (**Only available with the PKHeX Plugin Version**) Generates a PK9 and send it to the PKHeX Editor Viewer. Check the [Generate Legal PK9 Page](https://github.com/Manu098vm/Tera-Finder/wiki/How-to-generate-Legal-PK9-Pok%C3%A9mon-from-Tera-Raids) for more informations.
    * **Send Selected Result to Raid Editor** - Set the current Tera Raid Editor entry to the selected Raid. Check the [Raid Viewer & Editor Page](https://github.com/Manu098vm/Tera-Finder/wiki/Raid-Viewer-&-Editor) for more informations.
 
 ### Notes:
-- Event Data is Loaded from the save file. If no valid event data is detected, the tool can not generate Raid Event Data. This impact both standard Events and Mighty Events. Users can eventually import Raid Events (known as [Poké Portal News](https://projectpokemon.org/home/search/?q=Pok%C3%A9%20Portal%20Event&quick=1&type=downloads_file&nodes=223)) with the [News Importer]().
+- Event Data is Loaded from the save file. If no valid event data is detected, the tool can not generate Raid Event Data. This impact both standard Events and Mighty Events. Users can eventually import Raid Events (known as [Poké Portal News](https://projectpokemon.org/home/search/?q=Pok%C3%A9%20Portal%20Event&quick=1&type=downloads_file&nodes=223)) with the [News Importer](https://github.com/Manu098vm/Tera-Finder/wiki/Raid-Event---Pok%C3%A9-Portal-News-Importer).
 - The program is designed to use all the available power your CPU has in order to calculate results as fast as possible. Don't run the Seed searches if you need to run other programs that requires a substantial amount of CPU power.
