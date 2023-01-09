@@ -20,12 +20,14 @@ The window allows users to locate all the raids available in the save file, and 
 
 ### How To:
 1. Load the game on the console, save in-game and export the save file with any save manager.
+2. Import the Save File in the Tera Finder Launcher (or load it into PKHeX with Tera Finder as Plugin).
 2. Calculate a Seed with the [Raid Calculator](https://github.com/Manu098vm/Tera-Finder/wiki/Raid-Calculator) or the [Reward Calculator](https://github.com/Manu098vm/Tera-Finder/wiki/Reward-Calculator).
 3. Once you have a result that matches your likings, do the following actions in order to edit the current raid:
    * Select a seed from the Calculator
    * Right click
    * Click `Send Selected Result to Raid Editor`
 4. Once the wanted seeds/contents are set, close the Tera Raid Editor window and Export your edited save file.
+5. Restore the edited Save File in your console with any save manager.
 
 ### Notes
 - The tool generates Raid data based on the Game Progress set in the save file. The tool can not generate Raid Data for blank save files or for save files without valid progress. Users can eventually manually edit the SAV Progress Flags with the built-in [Game Flags Editor]().
