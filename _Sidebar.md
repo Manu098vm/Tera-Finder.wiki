@@ -4,7 +4,7 @@
    * [Standalone Launcher](https://github.com/Manu098vm/Tera-Finder/wiki/Standalone-Launcher)
    * [PKHeX Plugin](https://github.com/Manu098vm/Tera-Finder/wiki/PKHeX-Plugin)
    * [Connection to Remote Device](https://github.com/Manu098vm/Tera-Finder/wiki/Connect-To-Remote-Device)
-      * [Wi-Fi Connection]()
+      * [Wi-Fi Connection](https://github.com/Manu098vm/Tera-Finder/wiki/Connect-To-Remote-Device#wi-fi-connection-sys-botbase)
       * [USB Connection]()
 - [Features](https://github.com/Manu098vm/Tera-Finder/wiki/Features)
    * [Raid Viewer/Editor](https://github.com/Manu098vm/Tera-Finder/wiki/Raid-Viewer-&-Editor)
