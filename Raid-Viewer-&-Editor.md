@@ -7,7 +7,7 @@ The window allows users to locate all the raids available in the save file, and 
 
 **ONLY LEGAL EDITS ARE ALLOWED!**
 
-### Fields Explaination:
+### Fields Explanation:
 **Seed** - Raids in Scarlet & Violet are determined by a 32bit RNG seed, which the game uses to generate Pokémon details/stats and Raid Rewards based on its internal Encounter/Reward tables. Encounter Species, Raid Stars, Rewards, IVs, Nature etc are tied to the Seed.
 
 **Content** - The Raid Content Type. Different Content Types have different encounter tables. Standard is for 1-5 Stars raids from the base Game. Black is for 6 Stars raids from the base game. Event is for 1-5 Stars raids from Raid Events/Poké Portal News. Event-Mighty is for Unrivaled 7 Stars Raids from Raid Events/Poké Portal News.
