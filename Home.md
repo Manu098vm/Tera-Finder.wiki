@@ -21,6 +21,9 @@ This means only legal edits are allowed. As such, users won't be able to create 
 * [Supports localized languages](https://github.com/Manu098vm/Tera-Finder/wiki/General-Guide#about-the-localizations)
 
 ## Troubleshooting
+### **The editings I've done don't appear in-game**
+Raids are re-rolled every day. This means that if users were to edit an old save file, they would not be able to have the wanted raids. Users must use a Save File exported from the same day they want to inject/modify raids. Connecting online might also reroll dens. If the goal is to share raids online, the suggestion is to backup the save File after connecting online at least once in that same day.
+
 ### **The Launcher does not start**
 1. Ensure to have the latest NET Desktop Runtime 6.0. You can download it from [Here](https://dotnet.microsoft.com/en-us/download/dotnet/6.0). 
 2. Launching the app from inside the zip might not work correctly. Please extract the files in a proper folder before launching the exe.
