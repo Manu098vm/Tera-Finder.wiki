@@ -37,7 +37,7 @@ There can be mainly two causes:
 1. Ensure the encounter you want is feasable. Not all the Pokémon can be encountered in either Scarlet or Violet, as well as not all the Pokémon can be encountered in any Stars tier. Determined Encounters also have specifics Rewards. Not all the combinations are possible. Moreover, when users complete the Game, they will be locked out of 1-Star and 2-Star Raids. Meaning they can not encounter Tier1-2 Species anymore. I suggest [this Serebii Page](https://www.serebii.net/scarletviolet/teraraidbattles/1star.shtml) to check what encounters are available within the games.
 2. Increase the amount of `Max Calcs`. This is the number of results that the program will process. Your result might require an higher amount of calculations. This will require more time.
 
-### **The Seed Checker fails to calculate a seed for a Pokémon caught during the latest Raid Event**
+### **The Seed Checker fails to calculate a seed for a Pokémon caught during the latest Raid Event and/or the Calculator fails to generate PK9 files for new Raid Events**
 - If you're using the Standalone Launcher, you need to replace the PKHeX.Core.dll with the updated one. You can find find that by downloading the latest dev commit from [Project Pokémon](https://projectpokemon.org/home/files/file/2445-pkhex-development-build/).
 - If you're using the PKHeX Plugin, you need to update the PKHeX executable to the latest commit. You can find that by downloading the latest dev build from [Project Pokémon](https://projectpokemon.org/home/files/file/2445-pkhex-development-build/).
 
