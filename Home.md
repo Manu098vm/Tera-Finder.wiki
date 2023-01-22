@@ -40,6 +40,7 @@ There can be mainly two causes:
 ### **The Seed Checker fails to calculate a seed for a Pokémon caught during the latest Raid Event**
 - If you're using the Standalone Launcher, you need to replace the PKHeX.Core.dll with the updated one. You can find find that by downloading the latest dev commit from [Project Pokémon](https://projectpokemon.org/home/files/file/2445-pkhex-development-build/).
 - If you're using the PKHeX Plugin, you need to update the PKHeX executable to the latest commit. You can find that by downloading the latest dev build from [Project Pokémon](https://projectpokemon.org/home/files/file/2445-pkhex-development-build/).
+
 **N.B**: Upgrading the PKHeX.Core to an unstable build may make certain features inoperable or corrupt your save file. Make backups of your saves before using. Use at your own risk. I will not give support for bugs when using a dev build.
 
 ### **When using the Raid/Rewards Calculators the PC slows down and the CPU usage skyrockets to 100%**
