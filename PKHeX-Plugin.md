@@ -3,7 +3,7 @@
 
 Tera-Finder can be used as a Plugin to interface with save files loaded into PKHeX.
 
-Currently the Plugin only works with .NET 7 Builds of PKHeX. Users have to compile PKHeX from its [Source Code](https://github.com/kwsch/PKHeX), or grab the PKHeX Dev Build from [here](https://projectpokemon.org/home/files/file/2445-pkhex-development-build/).
+Currently the Plugin only works with .NET 7 Builds of PKHeX. Users have to compile PKHeX from its [Source Code](https://github.com/kwsch/PKHeX), or grab the PKHeX Dev Build from [Project Pokémon](https://projectpokemon.org/home/files/file/2445-pkhex-development-build/).
 
 The [PKHeX README](https://github.com/kwsch/PKHeX/blob/master/README.md#building) contains informations about the building process.
 
