@@ -25,12 +25,12 @@ This means only legal edits are allowed. As such, users won't be able to create 
 Raids are re-rolled every day. This means that if users were to edit an old save file, they would not be able to have the wanted raids. Users must use a Save File exported from the same day they want to inject/modify raids. Connecting online might also reroll dens. If the goal is to share raids online, the suggestion is to backup the save File after connecting online at least once in that same day.
 
 ### **The Launcher does not start**
-1. Ensure to have the latest NET Desktop Runtime 6.0. You can download it from [Here](https://dotnet.microsoft.com/en-us/download/dotnet/6.0). 
+1. Ensure to have the latest NET Desktop Runtime 7.0. You can download it from [Here](https://dotnet.microsoft.com/en-us/download/dotnet/7.0). 
 2. Launching the app from inside the zip might not work correctly. Please extract the files in a proper folder before launching the exe.
 3. Launching the app from a Cloud folder might not work correctly.
 
 ### **The Plugins do not show up on the latest PKHeX release**
-- The Tera Finder Plugin currently only works on .NET 6 PKHeX builds. Please refer to the [plugin page](https://github.com/Manu098vm/Tera-Finder/wiki/PKHeX-Plugin) for more information.
+- The Tera Finder Plugin currently only works on .NET 7 PKHeX builds. Please refer to the [plugin page](https://github.com/Manu098vm/Tera-Finder/wiki/PKHeX-Plugin) for more information.
 
 ### **The Calculator does not show up any results**
 There can be mainly two causes:
@@ -38,8 +38,9 @@ There can be mainly two causes:
 2. Increase the amount of `Max Calcs`. This is the number of results that the program will process. Your result might require an higher amount of calculations. This will require more time.
 
 ### **The Seed Checker fails to calculate a seed for a Pokémon caught during the latest Raid Event**
-- If you're using the Standalone Launcher, you need to replace the PKHeX.Core.dll with the updated one. You can find find that by building the latest commit from the [PKHeX source code](https://github.com/kwsch/PKHeX).
-- If you're using the PKHeX Plugin, you need to update PKHeX to the latest commit. You can do that by building the latest commit from the [PKHeX source code](https://github.com/kwsch/PKHeX). 
+- If you're using the Standalone Launcher, you need to replace the PKHeX.Core.dll with the updated one. You can find find that by downloading the latest dev commit from [Project Pokémon](https://projectpokemon.org/home/files/file/2445-pkhex-development-build/).
+- If you're using the PKHeX Plugin, you need to update the PKHeX executable to the latest commit. You can find that by downloading the latest dev build from [Project Pokémon](https://projectpokemon.org/home/files/file/2445-pkhex-development-build/).
+**N.B**: Upgrading the PKHeX.Core to an unstable build may make certain features inoperable or corrupt your save file. Make backups of your saves before using. Use at your own risk. I will not give support for bugs when using a dev build.
 
 ### **When using the Raid/Rewards Calculators the PC slows down and the CPU usage skyrockets to 100%**
 - The program is designed to use all the available power your CPU has in order to calculate results as fast as possible. Don't run the Seed searches if you need to run other programs that requires a substantial amount of CPU power.
