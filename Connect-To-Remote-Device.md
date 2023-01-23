@@ -1,7 +1,7 @@
 This feature serves to read save data from the console memory (RAM), while the game is opened. This allows users to view/edit raids without the need to backup and restore save files. It is suggested to connect the program while the game is on the Title Screen. Any editings done with the game opened after the initial Title Screen will need a game reboot to be effective.
 
 ### Wi-Fi Connection (sys-botbase)
-1. Download [the official sys-botbase](https://github.com/olliz0r/sys-botbase/releases) and copy the the ``atmosphere`` folder to the root of your SD card. 
+1. Download [the official sys-botbase](https://github.com/olliz0r/sys-botbase/releases) and copy the ``atmosphere`` folder to the root of your SD card. 
 1. Reboot your Switch to CFW and go to the internet settings. Take a note of the IP Address of your Nintendo Switch, this should be added to the configuration when setting up the Tera Finder Connection, together with port `6000`.
 
 ### USB Connection (usb-botbase)
