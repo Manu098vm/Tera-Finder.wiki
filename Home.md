@@ -11,6 +11,7 @@ This means only legal edits are allowed. As such, users won't be able to create 
 
 ## Features and Guides:
 * [Initial Setup](https://github.com/Manu098vm/Tera-Finder/wiki/General-Guide)
+* [Connection to Remote Device](https://github.com/Manu098vm/Tera-Finder/wiki/Connect-To-Remote-Device)
 * [Import Poké Portal News in Zip/Folder formats](https://github.com/Manu098vm/Tera-Finder/wiki/Raid-Event---Pok%C3%A9-Portal-News-Importer)
 * [View & Edit Raids from a Save File](https://github.com/Manu098vm/Tera-Finder/wiki/Raid-Viewer-&-Editor)
 * [Reverse a Pokémon into its origin Seed to check legality](https://github.com/Manu098vm/Tera-Finder/wiki/Seed-Checker)
