@@ -30,8 +30,8 @@ Raids are re-rolled every day. This means that if users were to edit an old save
 2. Launching the app from inside the zip might not work correctly. Please extract the files in a proper folder before launching the exe.
 3. Launching the app from a Cloud folder might not work correctly.
 
-### **The Plugins do not show up on the latest PKHeX release**
-- The Tera Finder Plugin currently only works on .NET 7 PKHeX builds. Please refer to the [plugin page](https://github.com/Manu098vm/Tera-Finder/wiki/PKHeX-Plugin) for more information.
+### **The PKHEeX plugins do not show up**
+- The Tera Finder Plugins currently only works on .NET 7 PKHeX builds. Please refer to the [plugin page](https://github.com/Manu098vm/Tera-Finder/wiki/PKHeX-Plugin) for more information.
 
 ### **The Calculator does not show up any results**
 There can be mainly two causes:
