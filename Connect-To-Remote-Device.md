@@ -1,4 +1,4 @@
-This feature serves to read save data from the console memory (RAM), while the game is opened. This allows users to view/edit raids without the need to backup and restore save files. It is suggested to connect the program while the game is on the Title Screen. Any editings done with the game opened after the initial Title Screen will need a game reboot to be effective.
+This feature serves to read save data from the console memory (RAM), while the game is opened. This allows users to view/edit raids without the need to backup and restore save files. 
 
 ### Wi-Fi Connection (sys-botbase)
 1. Download [the official sys-botbase](https://github.com/olliz0r/sys-botbase/releases) and copy the ``atmosphere`` folder to the root of your SD card. 
@@ -17,5 +17,6 @@ This feature serves to read save data from the console memory (RAM), while the g
 4. Click `Connect` and wait.
 
 ### Notes:
-* The Game Flags Editor and the Poké Portal News Importer don't work with the Remote Device Connection. If you want to use those features, please load local save files.
+* It is suggested to connect the program while the game is on the Title Screen. Any editings done with the game opened after the initial Title Screen will need a game reboot to be effective.
 * If editings seeds while on the Title Screen, be sure to have booted and saved the game at least once before in the same day. Not doing so may cause seeds re-roll once button A is pressed.
+* The Game Flags Editor and the Poké Portal News Importer don't work with the Remote Device Connection. If you want to use those features, please load local save files.
