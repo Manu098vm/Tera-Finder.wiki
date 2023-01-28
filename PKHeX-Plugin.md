@@ -1,4 +1,3 @@
-# PKHeX Plugin
 ![immagine](https://user-images.githubusercontent.com/52102823/215163589-4f0c16f5-fbc6-4b22-8dd2-d776a6a6f7ec.png)
 
 Tera-Finder can be used as a Plugin to interface with save files loaded into PKHeX.
