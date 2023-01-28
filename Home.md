@@ -48,5 +48,5 @@ There can be mainly two causes:
 - The program is designed to use all the available power your CPU has in order to calculate results as fast as possible. Don't run the Seed searches if you need to run other programs that requires a substantial amount of CPU power.
 
 ## Support
-If you find any bug or you need support, please write a thread in the [Project Pokémon forums](https://projectpokemon.org/home/forums/forum/23-saves-editing-help/).
+If you find any bug or you need support, please write a comment in the [Project Pokémon thread](https://projectpokemon.org/home/forums/topic/62964-scvi-tera-finder-saveram-tera-raid-viewer-editor-calculator-and-more/).
 Alternatively, feel free to contact me on my [Discord Server](https://discord.gg/F9nMfvw9sS).
