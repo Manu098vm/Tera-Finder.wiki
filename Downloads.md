@@ -1,5 +1,3 @@
-# Downloads
-
 ## Stable Release Download
 A stable release is available for users to download in the [Repository Release Page](https://github.com/Manu098vm/Tera-Finder/releases).
 Users are strongly recommended to use the latest stable release available. I won't give support for old releases.
