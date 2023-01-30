@@ -47,6 +47,10 @@ There can be mainly two causes:
 ### **When using the Raid/Rewards Calculators the PC slows down and the CPU usage skyrockets to 100%**
 - The program is designed to use all the available power your CPU has in order to calculate results as fast as possible. Don't run the Seed searches if you need to run other programs that requires a substantial amount of CPU power.
 
+### **The program does not connect to the Remote Device**
+* Ensure to have installed correctly sys-botbase or usb-botbase and to follow carefully all the steps described [here](https://github.com/Manu098vm/Tera-Finder/wiki/Connect-To-Remote-Device).
+* The use of homebrews such as Edizon, Tesla Overlay, or Cheat Codes and Game Mods may shift your console memory. If you encounter connection problems, please disable all of those.
+
 ## Support
 If you find any bug or you need support, please write a comment in the [Project Pokémon thread](https://projectpokemon.org/home/forums/topic/62964-scvi-tera-finder-saveram-tera-raid-viewer-editor-calculator-and-more/).
 Alternatively, feel free to contact me on my [Discord Server](https://discord.gg/F9nMfvw9sS).
