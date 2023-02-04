@@ -8,5 +8,5 @@
       * [USB Connection](https://github.com/Manu098vm/Tera-Finder/wiki/Connect-To-Remote-Device#usb-connection-usb-botbase)
 
 ### About the Localizations:
-* If using the Standalone Launcher, the language is chosen based on the Save File language. Default is English.
+* If using the Standalone Launcher, the language is chosen based on the Save File language. When no save file is loaded, users can change the default language in `Tools` -> `Default Language`.
 * If using the PKHeX Plugin, the language is chosen based on the language set in PKHeX.
