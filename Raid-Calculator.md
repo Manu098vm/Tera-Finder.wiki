@@ -1,6 +1,6 @@
 This feature serves to calculate Raid encounters based on wanted filters. This allows users to inject seeds to encounter wanted Tera Raids and to generate PK9 with wanted Pokémon details. This can not be used for legit RNG Manipulations. Daily seeds are generated through crypto secure RNG, hence the advances can not be predicted.
 
-![immagine](https://user-images.githubusercontent.com/52102823/211337079-a48f16b9-bd4f-40a1-9381-4c646635be05.png)
+![immagine](https://user-images.githubusercontent.com/52102823/222386664-953bc262-5ba0-40d3-8670-51f161e1e647.png)
 
 **ONLY LEGAL RAIDS WILL BE COMPUTED!**
 
