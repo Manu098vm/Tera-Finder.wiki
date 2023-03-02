@@ -1,6 +1,6 @@
 This feature serves to calculate Raid encounters based on wanted filters. This allows users to inject seeds to encounter Tera Raids with wanted Item Rewards. This can not be used for legit RNG Manipulations. Daily seeds are generated through crypto secure RNG, hence the advances can not be predicted.
 
-![immagine](https://user-images.githubusercontent.com/52102823/211357085-22ce0e25-7935-48c3-be46-e8d0ec7c82dd.png)
+![immagine](https://user-images.githubusercontent.com/52102823/222398930-9a2dc046-fcfc-4e6c-956b-df887ac1131f.png)
 
 **ONLY LEGAL RAIDS WILL BE COMPUTED!**
 
@@ -12,6 +12,8 @@ This feature serves to calculate Raid encounters based on wanted filters. This a
 **Content** - The Raid Content Type. Different Content Types have different encounter tables. Standard is for 1-5 Stars raids from the base Game. Black is for 6 Stars raids from the base game. Event is for 1-5 Stars raids from Raid Events/Poké Portal News. Event-Mighty is for Unrivaled 7 Stars Raids from Raid Events/Poké Portal News.
 
 **Sandwich Boost** - Every boost level guarantees an extra item roll. 
+
+**Event Index** - This field is used only by Event and Event-Mighty Raids. Standard and Black Raids will have this field set as `-1`. Each Poké Portal News has up to 10 different _Delivery Group IDs_. These IDs are known as `Event Index`, and they're responsible, among other things, to the Species determination. Tera Finder does its best to determine a proper Event Index based on the currently selected Raid in the Viewer/Editor window. Users can eventually manually input a different Index for the calculations, if they desire so, but please do note that this modification will not take any effect to the Raid Editor.
 
 **Show All Results** - If disabled, stop the search after the first result that matches the filters. Ignored if no filter is set.
 
