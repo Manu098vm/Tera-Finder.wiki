@@ -38,14 +38,14 @@ There can be mainly two causes:
 1. Ensure the encounter you want is feasable. Not all the Pokémon can be encountered in either Scarlet or Violet, as well as not all the Pokémon can be encountered in any Stars tier. Determined Encounters also have specifics Rewards. Not all the combinations are possible. Moreover, when users complete the Game, they will be locked out of 1-Star and 2-Star Raids. Meaning they can not encounter Tier1-2 Species anymore. I suggest [this Serebii Page](https://www.serebii.net/scarletviolet/teraraidbattles/1star.shtml) to check what encounters are available within the games.
 2. Increase the amount of `Max Calcs`. This is the number of results that the program will process. Your result might require an higher amount of calculations. This will require more time.
 
+### The Raid Viewer / Editor fails to change a Raid into the "Event" or "Event-Mighty" Content Type and/or the Calculator fails to Calculate Event Raids
+Some Raid Events pick the Pokémon Species based on Delivery Group IDs (Event Index). When a Save File is loaded or a Remote Device is connected, Tera Finder does its best to determine the correct Event Index and show the right event Species. Even if this should give reliable results in most of the scenarions, there's the chance it might fail in some circumstances, such as the user manually changing the Event Content type. If using Tera Finder  for calculations without a Save File loaded / Remote Device connected, users have to input the correct Event Index by themselves. This is usually either 0, 1 or 2.
+
 ### **The Seed Checker fails to calculate a seed for a Pokémon caught during the latest Raid Event and/or the Calculator fails to generate PK9 files for new Raid Events**
 - If you're using the Standalone Launcher, you need to replace the PKHeX.Core.dll with the updated one. You can find find that by downloading the latest dev commit from [Project Pokémon](https://projectpokemon.org/home/files/file/2445-pkhex-development-build/).
 - If you're using the PKHeX Plugin, you need to update the PKHeX executable to the latest commit. You can find that by downloading the latest dev build from [Project Pokémon](https://projectpokemon.org/home/files/file/2445-pkhex-development-build/).
 
 **N.B**: Upgrading the PKHeX.Core to an unstable build may make certain features inoperable or corrupt your save file. Make backups of your saves before using. Use at your own risk. I will not give support for bugs when using a dev build.
-
-### The Raid Viewer / Editor fails to change a Raid into the "Event" or "Event-Mighty" Content Type and/or the Calculator fails to Calculate Event Raids
-Some Raid Events pick the Pokémon Species based on Delivery Group IDs (Event Index). Tera Finder does its best to determine the correct Event Index and show the right event Species. Even if this should give reliable results in most of the scenarions, there's the chance it might fail in some circumstances, such as the user manually changing the Event Content type.
 
 ### **When using the Raid/Rewards Calculators the PC slows down and the CPU usage skyrockets to 100%**
 - The program is designed to use all the available power your CPU has in order to calculate results as fast as possible. Don't run the Seed searches if you need to run other programs that requires a substantial amount of CPU power.
