@@ -1,7 +1,7 @@
 This feature requires either a valid Scarlet or Violet save file to be loaded into the program, or an ongoing connection to remote device (wifi or usb). 
 The window allows users to locate all the raids available in the save file/ram, and eventually edit the seeds/contents to get wanted encounters/rewards.
 
-![immagine](https://user-images.githubusercontent.com/52102823/222386057-3485c5ba-ec59-419c-aa40-ecefc936f6d9.png)
+![immagine](https://user-images.githubusercontent.com/52102823/222405462-61516524-29a2-4f1a-bbc2-decb8b3b909d.png)
 
 **N.B:** Raids are re-rolled every day. This means that if users were to edit an old save file, they would not be able to have the wanted raids. Users must use a Save File exported from the same day they want to inject/modify raids. Connecting online might also reroll dens. If the goal is to share raids online, the suggestion is to backup the save File after connecting online at least once in that same day. This same logic also applies for those who use the `Connect to Remote Device` feature. Please save in-game in the same day before connecting the program.
 
