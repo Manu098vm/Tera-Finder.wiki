@@ -1,4 +1,4 @@
-![immagine](https://user-images.githubusercontent.com/52102823/222382175-8dc3ab3c-4f6b-49d4-a775-f44394215402.png)
+![immagine](https://user-images.githubusercontent.com/52102823/222382356-92d287e8-c53e-4c52-91ef-cb5a9e0b9c48.png)
 
 Tera-Finder can be used as a standalone program with its own Launcher. 
 
