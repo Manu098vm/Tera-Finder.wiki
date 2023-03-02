@@ -44,6 +44,9 @@ There can be mainly two causes:
 
 **N.B**: Upgrading the PKHeX.Core to an unstable build may make certain features inoperable or corrupt your save file. Make backups of your saves before using. Use at your own risk. I will not give support for bugs when using a dev build.
 
+### The Raid Viewer / Editor fails to change a Raid into the "Event" or "Event-Mighty" Content Type and/or the Calculator fails to Calculate Event Raids
+Some Raid Events pick the Pokémon Species based on Delivery Group IDs (Event Index). Tera Finder does its best to determine the correct Event Index and show the right event Species. Even if this should give reliable results in most of the scenarions, there's the chance it might fail in some circumstances, such as the user manually changing the Event Content type.
+
 ### **When using the Raid/Rewards Calculators the PC slows down and the CPU usage skyrockets to 100%**
 - The program is designed to use all the available power your CPU has in order to calculate results as fast as possible. Don't run the Seed searches if you need to run other programs that requires a substantial amount of CPU power.
 
