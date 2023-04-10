@@ -5,7 +5,7 @@ I will periodically update this page with the missing entries. Feel free to cont
 
 For contributions, join my [Discord server](https://discord.gg/F9nMfvw9sS) and drop the dumped data in the `#tera-finder-discussion` channel :)
 
-* Missing Species:
+Missing Species:
 * Muk
 * Hypno
 * Pupitar (Scarlet exclusive)
