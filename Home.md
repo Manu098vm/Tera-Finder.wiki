@@ -24,7 +24,7 @@ This means only legal edits are allowed. As such, users won't be able to create 
 
 ## Troubleshooting
 ### **The editings I've done don't appear in-game**
-Raids are re-rolled every day. This means that if users were to edit an old save file, they would not be able to have the wanted raids. Users must use a Save File exported from the same day they want to inject/modify raids. Connecting online might also reroll dens. If the goal is to share raids online, the suggestion is to backup the save File after connecting online at least once in that same day.
+Raids and Outbreaks are re-rolled every day. This means that if users were to edit an old save file, they would not be able to have the wanted raids/outbreaks. Users must use a Save File exported from the same day they want to inject/modify raids or outbreaks. Connecting online might also reroll seeds. If the goal is to share raids online, the suggestion is to backup the save File after connecting online at least once in that same day. If using the Connection to Remote Device, ensure to connect from the Title Screen, and only after having saved the game at least once in the same day.
 
 ### **The Launcher does not start**
 1. Ensure to have the latest NET Desktop Runtime 7.0. You can download it from [Here](https://dotnet.microsoft.com/en-us/download/dotnet/7.0). 
@@ -56,6 +56,11 @@ Each Poké Portal News comes with up to 10 different  _Delivery Group IDs_. Thes
 * Tera Finder Remote Connection only supports the latest Game Version (currently 1.2.0).
 * The use of homebrews such as Edizon, Tesla Overlay, or Cheat Codes and Game Mods may shift your console memory. If you encounter connection problems, please disable all of those.
 * If the program still doesn't connect to the game, try saving in-game at least once and reboot your game.
+
+### **Edited Mass Outbreak does not Spawn any Pokémon**
+* The game has basic integrity checks for Outbreaks data. Illegal data prevents any spawns to appear.
+* Check in this [Serebii page](https://www.serebii.net/scarletviolet/massoutbreaks.shtml) if the Species you want is obtainable as a possible Outbreak.
+* Follow the [Mass Outbreak wiki page](https://github.com/Manu098vm/Tera-Finder/wiki/Mass-Outbreak-Viewer-&-Editor) carefully in order to obtain a legal Outbreak. 
 
 ## Support
 If you find any bug or you need support, please write a comment in the [Project Pokémon thread](https://projectpokemon.org/home/forums/topic/62964-scvi-tera-finder-saveram-tera-raid-viewer-editor-calculator-and-more/).
