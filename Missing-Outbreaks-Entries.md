@@ -3,7 +3,7 @@ Unfortunately, collecting all the Outbreaks data requires time, and Tera Finder 
 
 I will periodically update this page with the missing entries. Feel free to contribute missing data if you encounter a legit Outbreak for one of these missing Species!
 
-For contributions, join my [Discord server](https://discord.gg/F9nMfvw9sS) and drop the dumped data in the `#tera-finder-discussion` channel :)
+For contributions, join my [Discord server](https://discord.gg/F9nMfvw9sS) and drop the dumped data (guide on how to dump [here](https://github.com/Manu098vm/Tera-Finder/wiki/Mass-Outbreak-Viewer-&-Editor#how-to-export-and-restore-outbreaks)) in the `#tera-finder-discussion` channel :)
 
 Missing Species:
 * Muk
