@@ -8,7 +8,7 @@ This feature requires a valid Scarlet or Violet save file to be loaded into the 
 * Mass Outbreaks are re-rolled every day. This means that if users were to edit an old save file, they would not be able to have the wanted outbreaks. Users must use a Save File exported from the same day they want to inject/modify outbreaks. This same logic also applies to those who use the Connect to Remote Device feature. Please save in-game in the same day before connecting to the program.
 
 
-### How To:
+### How To Edit Outbreaks:
 1. Load the game on the console, save in-game and export the save file with any save manager.
 2. Import the Save File in the Tera Finder Launcher (or load it into PKHeX with Tera Finder as Plugin).
 3. Click on "Mass Outbreak Viewer/Editor".
@@ -19,3 +19,13 @@ This feature requires a valid Scarlet or Violet save file to be loaded into the 
    * If the pop-up does not appear, either the Species is invalid or Tera Finder doesn't have it in its Outbreak Database. Users can check the currently missing entries in this page. Feel free to contribute missing data if you encounter a legit Outbreak for one of the missing Species!
 5. Close the Mass Outbreak Editor window and Export the edited save file.
 6. Restore the edited Save File with any Save Manager.
+
+### How to Export and Restore Outbreaks:
+* To Export Outbreaks Data:
+   1. Select the Outbreaks you want to save/export.
+   2. On the top of the Outbreak Editor window, click on Tools -> Dump to JSON.
+   3. Select the path where you want to save the data, and click `Save`.
+* To Import Outbreaks Data:
+   1. Select the Outbreak you want to replace.
+   2. On the top of the Outbreak Editor window, click on Tools -> Import from JSON.
+   3. Select the Outbreak file you want to restore and click `Open`.
