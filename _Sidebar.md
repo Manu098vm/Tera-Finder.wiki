@@ -8,7 +8,7 @@
       * [USB Connection](https://github.com/Manu098vm/Tera-Finder/wiki/Connect-To-Remote-Device#usb-connection-usb-botbase)
 - [Features](https://github.com/Manu098vm/Tera-Finder/wiki/Features)
    * [Mass Outbreak Viewer/Editor](https://github.com/Manu098vm/Tera-Finder/wiki/Mass-Outbreak-Viewer-&-Editor)
-   * [Raid Viewer/Editor](https://github.com/Manu098vm/Tera-Finder/wiki/Raid-Viewer-&-Editor)
+   * [Tera Raid Viewer/Editor](https://github.com/Manu098vm/Tera-Finder/wiki/Raid-Viewer-&-Editor)
    * [Raid Calculator](https://github.com/Manu098vm/Tera-Finder/wiki/Raid-Calculator)
    * [Reward Calculator](https://github.com/Manu098vm/Tera-Finder/wiki/Reward-Calculator)
    * [Seed Checker](https://github.com/Manu098vm/Tera-Finder/wiki/Seed-Checker)
