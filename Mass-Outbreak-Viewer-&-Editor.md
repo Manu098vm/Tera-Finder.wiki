@@ -16,7 +16,7 @@ This feature requires a valid Scarlet or Violet save file to be loaded into the 
    * Any illegal outbreak (invalid Species or invalid Coordinates for said species) will result in no Spawns.
    * Users can use this [Serebii page](https://www.serebii.net/scarletviolet/massoutbreaks.shtml) to check the available Outbreak Species.
    * When selecting a Legal outbreak species, a pop-up should appear asking to load default values. Click Yes to correctly load a legal outbreak for the species.
-   * If the pop-up does not appear, either the Species is invalid or Tera Finder doesn't have it in its Outbreak Database. Users can check the currently missing entries in this page. Feel free to contribute missing data if you encounter a legit Outbreak for one of the missing Species!
+   * If the pop-up does not appear, either the Species is invalid or Tera Finder doesn't have it in its Outbreak Database. Users can check the currently missing entries in [this page](https://github.com/Manu098vm/Tera-Finder/wiki/Missing-Outbreak-Entries). Feel free to contribute missing data if you encounter a legit Outbreak for one of the missing Species!
 5. Close the Mass Outbreak Editor window and Export the edited save file.
 6. Restore the edited Save File with any Save Manager.
 
