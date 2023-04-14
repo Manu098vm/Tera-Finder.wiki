@@ -12,21 +12,31 @@ Missing Species:
 * Pelipper
 * Kirlia
 * Cacturne
+* Kricketot
 * Hippopotas
 * Hippowdon
 * Finneon
 * Lumineon
 * Weavile
 * Petilil
+* Sandile
+* Krokorok
+* Gothita
+* Gothorita
+* Gothitelle
+* Braviary
 * Zweilous (Scarlet exclusive)
 * Volcarona
 * Talonflame
 * Spewpa
+* Toxapex
 * Fomantis
 * Palossand
 * Sandaconda
 * Hattrem
 * Dolliv
+* Rellor
+* Nymble
 * Arctibax
 
 Missing Forms (I'm unsure if all these forms can be found as outbreaks):
