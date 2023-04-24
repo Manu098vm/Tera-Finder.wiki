@@ -53,7 +53,7 @@ Each Poké Portal News comes with up to 10 different  _Delivery Group IDs_. Thes
 
 ### **The program does not connect to the Remote Device**
 * Ensure to have installed correctly sys-botbase or usb-botbase and to follow carefully all the steps described [here](https://github.com/Manu098vm/Tera-Finder/wiki/Connect-To-Remote-Device).
-* Tera Finder Remote Connection only supports the latest Game Version (currently 1.2.0).
+* Tera Finder Remote Connection only supports the latest Game Version (currently 1.3.0).
 * The use of homebrews such as Edizon, Tesla Overlay, or Cheat Codes and Game Mods may shift your console memory. If you encounter connection problems, please disable all of those.
 * If the program still doesn't connect to the game, try saving in-game at least once and reboot your game.
 
