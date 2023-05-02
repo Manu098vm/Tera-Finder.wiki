@@ -8,7 +8,6 @@ For contributions, join my [Discord server](https://discord.gg/F9nMfvw9sS) and d
 Missing Species:
 * Muk
 * Hypno
-* Pupitar (Scarlet exclusive)
 * Pelipper
 * Kirlia
 * Cacturne
@@ -36,7 +35,6 @@ Missing Species:
 * Hattrem
 * Dolliv
 * Rellor
-* Nymble
 * Arctibax
 
 Missing Forms (I'm unsure if all these forms can be found as outbreaks):
@@ -52,5 +50,4 @@ Missing Forms (I'm unsure if all these forms can be found as outbreaks):
 * Oricorio Pom-Pom Style
 * Oricorio Pa'u Style
 * Oricorio Sensu Style
-* Lycanroc Dusk Form
 * Indeedee (♀)
