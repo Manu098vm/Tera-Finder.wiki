@@ -22,7 +22,6 @@ Missing Species:
 * Krokorok
 * Gothita
 * Gothorita
-* Gothitelle
 * Braviary
 * Zweilous (Scarlet exclusive)
 * Volcarona
