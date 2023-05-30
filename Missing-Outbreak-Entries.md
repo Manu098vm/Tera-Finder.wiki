@@ -16,11 +16,9 @@ Missing Species:
 * Hippowdon
 * Finneon
 * Lumineon
-* Weavile
 * Petilil
 * Sandile
 * Krokorok
-* Gothita
 * Gothorita
 * Braviary
 * Zweilous (Scarlet exclusive)
@@ -38,14 +36,10 @@ Missing Species:
 
 Missing Forms (I'm unsure if all these forms can be found as outbreaks):
 * Tauros Blaze Breed
-* Tauros Aqua Breed
 * Gastrodon West Sea
 * Gastrodon East Sea
-* Deerling Winter Form
 * Sawsbuck Spring Form
 * Sawsbuck Summer Form
-* Flabébé Red Flower
-* Flabébé Yellow Flower
 * Oricorio Pom-Pom Style
 * Oricorio Pa'u Style
 * Oricorio Sensu Style
