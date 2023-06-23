@@ -1,4 +1,4 @@
-This feature serves to determine the RNG Seed that originated a Pokémon that has been caught from a Tera Raid. This can also be used to check the legality of a Pokémon.
+This feature is for calculating the RNG Seed that generated a Pokémon from a Tera Raid. This can be used to check the legality of a Pokémon.
 
 ![immagine](https://user-images.githubusercontent.com/52102823/211360215-cc692561-16fa-480b-b093-0d46de444279.png)
 
