@@ -1,4 +1,4 @@
-Pokémon from Tera Raids can be tricky to be generated in PKHeX. Due to the alghorithm used, they all have strict PID-IV-Stats correlations.
+Pokémon from Tera Raids can be tricky to be generated in PKHeX. Due to the generation alghorithm the games use, they all have strict PID-IV-Stats correlations.
 
 ### How To:
 1. Use the [General Guide](https://github.com/Manu098vm/Tera-Finder/wiki/General-Guide) to download and launch Tera Finder.
