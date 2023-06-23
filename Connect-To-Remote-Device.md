@@ -1,4 +1,4 @@
-This feature serves to read save data from the console memory (RAM), while the game is opened. This allows users to view/edit raids without the need to backup and restore save files. 
+This feature is for reading block data from the console memory (RAM), while the game is running. This allows users to view/edit Raids and Outbreaks without the need to backup and restore save files. 
 
 ### Wi-Fi Connection (sys-botbase)
 1. Download [the official sys-botbase](https://github.com/olliz0r/sys-botbase/releases) and copy the ``atmosphere`` folder to the root of your SD card. 
