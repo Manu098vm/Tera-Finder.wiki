@@ -1,6 +1,6 @@
 This feature is for calculating Raid encounters based on wanted filters. This allows users to inject RNG seeds to encounter Tera Raids with wanted Item Rewards.
 
-This is not to be confused with legitimate RNG Manipulations. Daily seeds are generated through crypto secure RNG, hence the advances can not be predicted. All the seeds produced by Tera Finder are legal and can be produced naturally by the games.
+This is to not be confused with legitimate RNG Manipulations. Daily seeds are generated through crypto secure RNG, hence the advances can not be predicted. All the seeds produced by Tera Finder are legal and can be produced naturally by the games.
 
 ![immagine](https://user-images.githubusercontent.com/52102823/222398930-9a2dc046-fcfc-4e6c-956b-df887ac1131f.png)
 
