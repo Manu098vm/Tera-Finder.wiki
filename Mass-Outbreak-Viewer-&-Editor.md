@@ -20,7 +20,7 @@ This feature requires a valid Scarlet or Violet save file to be loaded into the 
 5. Close the Mass Outbreak Editor window and Export the edited save file.
 6. Restore the edited Save File with any Save Manager.
 
-### How to Export and Restore Outbreaks:
+### How to Backup and Restore Outbreaks:
 * To Export Outbreaks Data:
    1. Select the Outbreaks you want to save/export.
    2. On the top of the Outbreak Editor window, click on Tools -> Dump to JSON.
