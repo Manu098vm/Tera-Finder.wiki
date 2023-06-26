@@ -1,6 +1,6 @@
 This feature is for calculating Raid encounters based on wanted filters. This allows users to inject RNG seeds to encounter and share wanted Tera Raids or to generate PK9 files with wanted Pokémon details. 
 
-This is not to be confused with legitimate RNG Manipulations. Daily seeds are generated through crypto secure RNG, hence the advances can not be predicted.
+This is to not be confused with legitimate RNG Manipulations. Daily seeds are generated through crypto secure RNG, hence the advances can not be predicted.
 All the seeds produced by Tera Finder are legal and can be produced naturally by the games.
 
 ![immagine](https://user-images.githubusercontent.com/52102823/222386664-953bc262-5ba0-40d3-8670-51f161e1e647.png)
