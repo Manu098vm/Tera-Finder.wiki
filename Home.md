@@ -39,8 +39,8 @@ Mainly two causes.
 2. Increase the amount of `Max Calcs`. This is the number of results that the program will process. Your result might require an higher amount of calculations. This will require more time.
 ***
 
-### **The Calculator fails to calculate Event Raids** or
-### **The Raid Viewer / Editor fails to change a Raid into the "Event" or "Event-Mighty" Content Type**:
+### **The Raid Viewer / Editor fails to change a Raid into the "Event" or "Event-Mighty" Content Type** or
+### **The Calculator fails to calculate Event Raids**:
 Each Poké Portal News comes with up to 10 different  _Delivery Group IDs_. These IDs are known as `Event Index`, and they're responsible, among other things, to the Species determination. When a Save File is loaded or a Remote Device is connected, Tera Finder does its best to determine the correct Event Index and show the right event Species. Even if this should give reliable results in most of the scenarions, there's the chance it might fail in some circumstances, such as the user manually changing the Event Content type. If using Tera Finder  for calculations without a Save File loaded / Remote Device connected, users have to input the correct Event Index by themselves. This is usually either 0, 1 or 2.
 ***
 
