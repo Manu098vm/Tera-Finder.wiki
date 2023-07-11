@@ -41,7 +41,7 @@ Mainly two causes.
 
 ### **The Raid Viewer / Editor fails to change a Raid into the "Event" or "Event-Mighty" Content Type** or
 ### **The Calculator fails to calculate Event Raids**:
-Each Poké Portal News comes with up to 10 different  _Delivery Group IDs_. These IDs are known as `Event Index`, and they're responsible, among other things, to the Species determination. When a Save File is loaded or a Remote Device is connected, Tera Finder does its best to determine the correct Event Index and show the right event Species. Even if this should give reliable results in most of the scenarions, there's the chance it might fail in some circumstances, such as the user manually changing the Event Content type. If using Tera Finder  for calculations without a Save File loaded / Remote Device connected, users have to input the correct Event Index by themselves. This is usually either 0, 1 or 2.
+Each Poké Portal News comes with up to 10 different  _Delivery Group IDs_. These IDs are known as `Event Index`, and they're responsible, among other things, to the Species determination. When a Save File is loaded or a Remote Device is connected, Tera Finder does its best to determine the correct Event Index and show the right event Species. Even if this should give reliable results in most of the scenarions, there's the chance it might fail in some circumstances, such as the user manually changing the Event Content type. If using Tera Finder  for calculations without a Save File loaded / Remote Device connected, users have to input the correct Event Index by themselves. This is usually either 0, 1, 2 or 3.
 ***
 
 ### **The Seed Checker fails to calculate a seed for a Pokémon caught during the latest Raid Event** or
@@ -67,8 +67,7 @@ Each Poké Portal News comes with up to 10 different  _Delivery Group IDs_. Thes
 
 ### **When using the Raid/Rewards Calculators the PC slows down and the CPU usage skyrockets to 100%**:
 - This is normal. The program is designed to use all the available power your CPU has in order to calculate results as fast as possible. Don't run the Seed searches if you need to run other programs that requires a substantial amount of CPU power.
-***
 
 ## Support
 If you find any bug or you need support, please write a comment in the [Project Pokémon thread](https://projectpokemon.org/home/forums/topic/62964-scvi-tera-finder-saveram-tera-raid-viewer-editor-calculator-and-more/).
-Alternatively, feel free to contact me on my [Discord Server](https://discord.gg/F9nMfvw9sS).
+Alternatively, feel free to contact me on my [Discord Server](https://discord.gg/yWveAjKbKt).
