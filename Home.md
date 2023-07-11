@@ -22,10 +22,11 @@ This means only legal edits are allowed. As such, users won't be able to create 
 * [Edit Tera Raid related Game Progress/Caught Flags](https://github.com/Manu098vm/Tera-Finder/wiki/Game-Flags-Editor)
 * [Supports localized languages](https://github.com/Manu098vm/Tera-Finder/wiki/General-Guide#about-the-localizations)
 
-## Troubleshooting
+# Troubleshooting
 * ### **The editings I've done don't appear in-game**:
 Raids and Outbreaks are re-rolled every day. This means that if users were to edit an old save file, they would not be able to have the wanted raids/outbreaks. Users must use a Save File exported from the same day they want to inject/modify raids or outbreaks. Connecting online might also reroll seeds. If the goal is to share raids online, the suggestion is to backup the save File after connecting online at least once in that same day. If using the Connection to Remote Device, ensure to connect from the Title Screen, and only after having saved the game at least once in the same day.
 
+***
 
 
 * ### **The Launcher does not start**:
