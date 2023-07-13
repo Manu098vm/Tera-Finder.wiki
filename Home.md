@@ -40,7 +40,8 @@ Mainly two causes.
 ***
 
 ### **The Calculator doesn't list any Species for Events and Mighty Events**:
-Event Data is loaded from the save file or from the console's RAM, if Tera Finder is connected remotely. If there's no loaded data, the tool can not generate Event Raids. Users can eventually manually import the Events Data (known as [Poké Portal News](https://projectpokemon.org/home/search/?q=Pok%C3%A9%20Portal%20Event&quick=1&type=downloads_file&nodes=223)) with the [News Importer](https://github.com/Manu098vm/Tera-Finder/wiki/Raid-Event---Pok%C3%A9-Portal-News-Importer).
+Event Data is loaded from the save file or from the console's RAM, if Tera Finder is connected remotely. If there's no loaded data, the tool can not generate Event Raids. Users can eventually manually import the Event Data (known as [Poké Portal News](https://projectpokemon.org/home/search/?q=Pok%C3%A9%20Portal%20Event&quick=1&type=downloads_file&nodes=223)) with the [News Importer](https://github.com/Manu098vm/Tera-Finder/wiki/Raid-Event---Pok%C3%A9-Portal-News-Importer).
+***
 
 ### **The Raid Viewer / Editor fails to change a Raid into the "Event" or "Event-Mighty" Content Type** or
 ### **The Calculator fails to calculate Event Raids**:
