@@ -17,4 +17,4 @@
    * [Game Flags Editor](https://github.com/Manu098vm/Tera-Finder/wiki/Game-Flags-Editor)
    * [Generate Legal PK9](https://github.com/Manu098vm/Tera-Finder/wiki/How-to-generate-Legal-PK9-Pok%C3%A9mon-from-Tera-Raids)
 - [Troubleshooting](https://github.com/Manu098vm/Tera-Finder/wiki#troubleshooting)
-- [Upgrade PKHeX.Core](https://github.com/Manu098vm/Tera-Finder/wiki#the-seed-checker-fails-to-calculate-a-seed-for-a-pok%C3%A9mon-caught-during-the-latest-raid-event-andor-the-calculator-fails-to-generate-pk9-files-for-new-event-raids)
+- [Upgrade PKHeX.Core](https://github.com/Manu098vm/Tera-Finder/wiki#the-calculator-fails-to-generate-pk9-files-for-new-event-raids)
