@@ -9,3 +9,4 @@ This feature allows users to import Event Raids from the [PPorg Event Gallery](h
    * If you downloaded the events from the [PPorg GitHub Event Gallery](https://github.com/projectpokemon/EventsGallery) and you don't have the event ZIP, select the Folder that cointains the event files you want.
 5. Export the Save File.
 6. Restore the edited Save File in your console with any save manager.
+7. Advance the console Date/Time by a Day to reroll the Raid dens. 
