@@ -9,7 +9,6 @@ Missing Species:
 * Muk
 * Hypno
 * Pelipper
-* Kirlia
 * Cacturne
 * Kricketot
 * Hippopotas
