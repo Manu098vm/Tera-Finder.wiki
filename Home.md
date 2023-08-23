@@ -44,7 +44,7 @@ Event Data is loaded from the save file or from the console's RAM, if Tera Finde
 ***
 
 ### **The Raid Viewer / Editor fails to change a Raid into the "Event" or "Event-Mighty" Content Type**:
-Each Poké Portal News comes with up to 10 different  _Delivery Group IDs_. These IDs are known as `Event Index`, and they're responsible, among other things, to the Raid's Species determination. When a Save File is loaded or a Remote Device is connected, Tera Finder does its best to determine the correct Event Index and show the right event Species. Do not edit a Standard/Black Raid into an Event/Mighty raid. Doing so would most likely make its Group ID invalid. Tera Finder would still try to calculate a species for the edited raid, but it's likely to fail. 
+Each Poké Portal News comes with up to 10 different  _Delivery Group IDs_. These IDs are known as `Event Index`, and they're responsible, among other things, to the Raid's Species determination. When a Save File is loaded or a Remote Device is connected, Tera Finder does its best to determine the correct Event Index and show the right event Species. Do not edit a Standard/Black Raid into an Event/Mighty raid. Doing so would most likely break its _Delivery Group ID_. Tera Finder would still try to calculate a species for the edited raid, but it's likely to fail. 
 ***
 
 ### **The Seed Checker fails to calculate a seed for a Pokémon caught during the latest Raid Event** or
