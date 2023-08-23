@@ -49,7 +49,7 @@ Each Poké Portal News comes with up to 10 different  _Delivery Group IDs_. Thes
 
 ### **The Seed Checker fails to calculate a seed for a Pokémon caught during the latest Raid Event** or
 ### **The Calculator fails to generate PK9 files for new Event Raids**:
-- If you're using the Standalone Launcher, you need the Tera Finder Dev Build (instructions to download the Dev Builds [here](https://github.com/Manu098vm/Tera-Finder/wiki/Downloads#cidev-builds)). You'll notice a bunch of DLL files. You'll have to replace the PKHeX.Core.dll file with the latest one from the PKHeX Dev Build (download available on [Project Pokémon](https://projectpokemon.org/home/files/file/2445-pkhex-development-build/)).
+- If you're using the Standalone Launcher, you need the Tera Finder _Dev Build_ (instructions to download the Dev Builds [here](https://github.com/Manu098vm/Tera-Finder/wiki/Downloads#cidev-builds)). You'll notice a bunch of DLL files. You'll have to replace the **PKHeX.Core.dll** file with the latest one from the PKHeX Dev Build (download available on [Project Pokémon](https://projectpokemon.org/home/files/file/2445-pkhex-development-build/)).
 - If you're using the Tera Finder PKHeX Plugins, you need to update the PKHeX executable to the latest Dev Build (download available on [Project Pokémon](https://projectpokemon.org/home/files/file/2445-pkhex-development-build/)).
 
 **N.B.:** If Tera Finder doesn't start after updating to the latest PKHeX.Core dev build, it's due to some major changes the PKHeX APIs have had since the latest stable release. In this case you'll have to wait for a new stable release.
