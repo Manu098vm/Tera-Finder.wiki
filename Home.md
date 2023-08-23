@@ -43,9 +43,8 @@ Mainly two causes.
 Event Data is loaded from the save file or from the console's RAM, if Tera Finder is connected remotely. If there's no loaded data, the tool can not generate Event Raids. Users can eventually manually import the Event Data (known as [Poké Portal News](https://projectpokemon.org/home/search/?q=Pok%C3%A9%20Portal%20Event&quick=1&type=downloads_file&nodes=223)) with the [News Importer](https://github.com/Manu098vm/Tera-Finder/wiki/Raid-Event---Pok%C3%A9-Portal-News-Importer).
 ***
 
-### **The Raid Viewer / Editor fails to change a Raid into the "Event" or "Event-Mighty" Content Type** or
-### **The Calculator fails to calculate Event Raids**:
-Each Poké Portal News comes with up to 10 different  _Delivery Group IDs_. These IDs are known as `Event Index`, and they're responsible, among other things, to the Species determination. When a Save File is loaded or a Remote Device is connected, Tera Finder does its best to determine the correct Event Index and show the right event Species. Even if this should give reliable results in most of the scenarions, there's the chance it might fail in some circumstances, such as the user manually changing the Event Content type. If using Tera Finder  for calculations without a Save File loaded / Remote Device connected, users have to input the correct Event Index by themselves. This is usually either 0, 1, 2 or 3.
+### **The Raid Viewer / Editor fails to change a Raid into the "Event" or "Event-Mighty" Content Type**:
+Each Poké Portal News comes with up to 10 different  _Delivery Group IDs_. These IDs are known as `Event Index`, and they're responsible, among other things, to the Raid's Species determination. When a Save File is loaded or a Remote Device is connected, Tera Finder does its best to determine the correct Event Index and show the right event Species. Do not edit a Standard/Black Raid into an Event/Mighty raid. Doing so would most likely make its Group ID invalid. Tera Finder would still try to calculate a species for the edited raid, but it's likely to fail. 
 ***
 
 ### **The Seed Checker fails to calculate a seed for a Pokémon caught during the latest Raid Event** or
