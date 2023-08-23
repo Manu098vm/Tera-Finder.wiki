@@ -17,7 +17,7 @@ This feature is for reading block data from the console memory (RAM), while the 
 4. Click `Connect` and wait.
 
 ### Notes:
-* It is suggested to connect the program while the game is on the Title Screen. Any raid editings done with the game opened after the initial Title Screen will need a game reboot to be effective. Outbreaks editings won't take any effect if they're not done on the Title Screen.
+* It is suggested to connect the program while the game is on the Title Screen. Any raid editings done with the game opened after the initial Title Screen will need a game reboot to be effective. Outbreaks, Game Progress Flags and 7-Star Flags editings won't take any effect if they're not done on the Title Screen.
 * If editings Raid seeds or Outbreaks while on the Title Screen, be sure to have booted and saved the game at least once before in the same day. Not doing so may cause seeds re-roll once button A is pressed.
-* The Game Flags Editor and the Poké Portal News Importer don't work with the Remote Device Connection. If you want to use those features, please load local save files.
-* The use of homebrews such as Edizon, Tesla Overlay, or Cheat Codes and Game Mods may shift your console memory. If you encounter connection problems, please disable all of those.
+* The [Poké Portal News Importer](https://github.com/Manu098vm/Tera-Finder/wiki/Raid-Event---Pok%C3%A9-Portal-News-Importer) don't work with the Remote Device Connection. If you want to use that feature, please load local save files.
+* The use of homebrews such as Capture Sight, Edizon, Tesla Overlay, or Cheat Codes and Game Mods may shift your console memory. If you encounter connection problems, please disable all of those.
