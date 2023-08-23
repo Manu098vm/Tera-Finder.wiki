@@ -2,7 +2,7 @@ This feature is for calculating Raid encounters based on wanted filters. This al
 
 This is to not be confused with legitimate RNG Manipulations. Daily seeds are generated through crypto secure RNG, hence the advances can not be predicted. All the seeds produced by Tera Finder are legal and can be produced naturally by the games.
 
-![immagine](https://user-images.githubusercontent.com/52102823/222398930-9a2dc046-fcfc-4e6c-956b-df887ac1131f.png)
+![immagine](https://github.com/Manu098vm/Tera-Finder/assets/52102823/9a787a02-c7ae-4a25-aa71-0d98509b6591)
 
 **ONLY LEGAL RAIDS WILL BE COMPUTED!**
 
@@ -14,8 +14,6 @@ This is to not be confused with legitimate RNG Manipulations. Daily seeds are ge
 **Content** - The Raid Content Type. Different Content Types have different encounter tables. Standard is for 1-5 Stars raids from the base Game. Black is for 6 Stars raids from the base game. Event is for 1-5 Stars raids from Raid Events/Poké Portal News. Event-Mighty is for Unrivaled 7 Stars Raids from Raid Events/Poké Portal News.
 
 **Sandwich Boost** - Every boost level guarantees an extra item roll. 
-
-**Event Index** - This field is used only by Event and Event-Mighty Raids. Each Poké Portal News has up to 10 different Delivery Group IDs. These IDs are known as Event Index, and they're responsible, among other things, to the Species determination. When a Save File is loaded or a Remote Device is connected, Tera Finder does its best to determine a proper Event Index based on the currently selected Raid in the Viewer/Editor window. Users can eventually manually input a different Index for the calculations, if they desire so, but please do note that this modification will not take any effect to the Raid Editor. If using the Reward Calculator without a Save File loaded / Remote Device connected, users have to input the correct Event Index by themselves. This is usually either 0, 1 or 2.
 
 **Show All Results** - If disabled, stop the search after the first result that matches the filters. Ignored if no filter is set.
 
