@@ -45,4 +45,4 @@ Missing Forms:
 * Indeedee (♀)
 
 Missing (Kitakami) Species:
-All.
+* All.
