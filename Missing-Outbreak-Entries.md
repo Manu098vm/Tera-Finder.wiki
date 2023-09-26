@@ -5,7 +5,7 @@ I will periodically update this page with the missing entries. Feel free to cont
 
 For contributions, join my [Discord server](https://discord.gg/F9nMfvw9sS) and drop the dumped data (guide on how to dump [here](https://github.com/Manu098vm/Tera-Finder/wiki/Mass-Outbreak-Viewer-&-Editor#how-to-export-and-restore-outbreaks)) in the `#tera-finder-discussion` channel :)
 
-Missing Species:
+Missing (Paldea Mainland) Species:
 * Muk
 * Hypno
 * Pelipper
@@ -33,7 +33,7 @@ Missing Species:
 * Rellor
 * Arctibax
 
-Missing Forms (I'm unsure if all these forms can be found as outbreaks):
+Missing Forms:
 * Tauros Blaze Breed
 * Gastrodon West Sea
 * Gastrodon East Sea
@@ -43,3 +43,6 @@ Missing Forms (I'm unsure if all these forms can be found as outbreaks):
 * Oricorio Pa'u Style
 * Oricorio Sensu Style
 * Indeedee (♀)
+
+Missing (Kitakami) Species:
+All.
