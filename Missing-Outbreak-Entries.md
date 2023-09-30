@@ -10,7 +10,6 @@ Missing (Paldea Mainland) Species:
 * Hypno
 * Pelipper
 * Cacturne
-* Hippopotas
 * Hippowdon
 * Finneon
 * Lumineon
