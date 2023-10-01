@@ -5,7 +5,7 @@ I will periodically update this page with the missing entries. Feel free to cont
 
 For contributions, join my [Discord server](https://discord.gg/F9nMfvw9sS) and drop the dumped data (guide on how to dump [here](https://github.com/Manu098vm/Tera-Finder/wiki/Mass-Outbreak-Viewer-&-Editor#how-to-export-and-restore-outbreaks)) in the `#tera-finder-discussion` channel :)
 
-Missing (Paldea Mainland) Species:
+Missing Species (Paldea):
 * Muk
 * Pelipper
 * Cacturne
@@ -25,7 +25,7 @@ Missing (Paldea Mainland) Species:
 * Hattrem
 * Dolliv
 
-Missing Forms:
+Missing Forms (Paldea):
 * Gastrodon West Sea
 * Gastrodon East Sea
 * Sawsbuck Spring Form
@@ -33,7 +33,16 @@ Missing Forms:
 * Oricorio Pom-Pom Style
 * Oricorio Pa'u Style
 * Oricorio Sensu Style
-* Indeedee (♀)
 
 Missing (Kitakami) Species:
-* All.
+* Aipom (Violet exclusive)
+* Morpeko (Violet exclusive)
+* Bronzong
+* Hakamo-o
+* Flapple
+* Appletun
+
+Missing Forms (Kitakami):
+* Rockruff Dusk
+* Lycanrock Midday
+* Lycanrock Dusk
