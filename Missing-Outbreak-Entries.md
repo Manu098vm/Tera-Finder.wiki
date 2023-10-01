@@ -42,5 +42,4 @@ Missing Species (Kitakami):
 
 Missing Forms (Kitakami):
 * Rockruff Dusk
-* Lycanrock Midday
 * Lycanrock Dusk
