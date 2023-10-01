@@ -34,7 +34,7 @@ Missing Forms (Paldea):
 * Oricorio Pa'u Style
 * Oricorio Sensu Style
 
-Missing (Kitakami) Species:
+Missing Species (Kitakami):
 * Aipom (Violet exclusive)
 * Morpeko (Violet exclusive)
 * Bronzong
