@@ -7,18 +7,14 @@ For contributions, join my [Discord server](https://discord.gg/F9nMfvw9sS) and d
 
 Missing (Paldea Mainland) Species:
 * Muk
-* Hypno
 * Pelipper
 * Cacturne
 * Hippowdon
 * Finneon
 * Lumineon
 * Petilil
-* Sandile
 * Krokorok
-* Gothorita
 * Braviary
-* Zweilous (Scarlet exclusive)
 * Volcarona
 * Talonflame
 * Spewpa
@@ -28,11 +24,8 @@ Missing (Paldea Mainland) Species:
 * Sandaconda
 * Hattrem
 * Dolliv
-* Rellor
-* Arctibax
 
 Missing Forms:
-* Tauros Blaze Breed
 * Gastrodon West Sea
 * Gastrodon East Sea
 * Sawsbuck Spring Form
