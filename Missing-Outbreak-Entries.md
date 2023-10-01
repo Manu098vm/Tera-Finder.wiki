@@ -31,8 +31,6 @@ Missing Forms (Paldea):
 * Sawsbuck Spring Form
 * Sawsbuck Summer Form
 * Oricorio Pom-Pom Style
-* Oricorio Pa'u Style
-* Oricorio Sensu Style
 
 Missing Species (Kitakami):
 * Aipom (Violet exclusive)
