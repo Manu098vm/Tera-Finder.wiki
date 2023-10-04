@@ -13,7 +13,7 @@
       * [Raid Calculator](https://github.com/Manu098vm/Tera-Finder/wiki/Raid-Calculator)
       * [Reward Calculator](https://github.com/Manu098vm/Tera-Finder/wiki/Reward-Calculator)
    * [Seed Checker](https://github.com/Manu098vm/Tera-Finder/wiki/Seed-Checker)
-   * [Events/ Poké Portal News Importer](https://github.com/Manu098vm/Tera-Finder/wiki/Raid-Event---Pok%C3%A9-Portal-News-Importer)
+   * [Events/ Poké Portal News Importer](https://github.com/Manu098vm/Tera-Finder/wiki/Raid-and-Mass-Outbreak-Events-%E2%80%90-Pok%C3%A9-Portal-News-Importer)
    * [Game Flags Editor](https://github.com/Manu098vm/Tera-Finder/wiki/Game-Flags-Editor)
    * [Generate Legal PK9](https://github.com/Manu098vm/Tera-Finder/wiki/How-to-generate-Legal-PK9-Pok%C3%A9mon-from-Tera-Raids)
 - [Troubleshooting](https://github.com/Manu098vm/Tera-Finder/wiki#troubleshooting)
