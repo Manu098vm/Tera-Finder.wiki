@@ -33,7 +33,6 @@ Missing Forms (Paldea):
 * Oricorio Pom-Pom Style
 
 Missing Species (Kitakami):
-* Bronzong
 * Flapple
 * Appletun
 
