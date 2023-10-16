@@ -34,7 +34,6 @@ Missing Forms (Paldea):
 
 Missing Species (Kitakami):
 * Flapple
-* Appletun
 
 Missing Forms (Kitakami):
 * Rockruff Dusk
