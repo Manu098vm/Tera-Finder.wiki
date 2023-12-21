@@ -32,9 +32,164 @@ Missing Forms (Paldea):
 * Sawsbuck Summer Form
 * Oricorio Pom-Pom Style
 
-Missing Species (Kitakami):
-* Flapple
-
 Missing Forms (Kitakami):
 * Rockruff Dusk
 * Lycanrock Dusk
+
+Missing Species (Blueberry):
+* Bulbasaur
+* Charmander
+* Squirtle
+* Sandshrew
+* Vulpix
+* Oddish
+* Gloom
+* Vileplume
+* Venonat
+* Venomoth
+* Diglett
+* Dugtrio
+* Tentacool
+* Tentacruel
+* Slowpoke
+* Magnemite
+* Magneton
+* Dodrio
+* Seel
+* Dewgong
+* Grimer
+* Muk
+* Exeggutor
+* Hitmonlee
+* Hitmonchan
+* Rhydon
+* Horsea
+* Scyther
+* Electabuzz
+* Magmar
+* Tauros
+* Lapras
+* Porygon
+* Chikorita
+* Cyndaquil
+* Chinchou
+* Lanturn
+* Bellossom
+* Girafarig
+* Snubbull
+* Granbull
+* Qwilfish
+* Scizor
+* Skarmory
+* Tyrogue
+* Hitmontop
+* Elekid
+* Magby
+* Blissey
+* Slakoth
+* Vigoroth
+* Slaking
+* Plusle
+* Minun
+* Numel
+* Camerupt
+* Torkoal
+* Trapinch
+* Vibrava
+* Flygon
+* Swablu
+* Altaria
+* Zangoose
+* Seviper
+* Beldum
+* Metang
+* Chimchar
+* Piplup
+* Cranidos
+* Shieldon
+* Happiny
+* Finneon
+* Lumineon
+* Snover
+* Abomasnow
+* Snivy
+* Tepig
+* Oshawott
+* Blitzle
+* Zebstrika
+* Excadrill
+* Cottonee
+* Whimsicott
+* Sandile
+* Krokorok
+* Krookodile
+* Scrafty
+* Minccino
+* Cinccino
+* Gothita
+* Gothorita
+* Gothitelle
+* Duosion
+* Reuniclus
+* Alomomola
+* Joltik
+* Galvantula
+* Tynamo
+* Eelektrik
+* Eelektross
+* Axew
+* Fraxure
+* Cubchoo
+* Beartic
+* Golett
+* Golurk
+* Rufflet
+* Braviary
+* Vullaby
+* Mandibuzz
+* Chespin
+* Fennekin
+* Froakie
+* Fletchling
+* Fletchinder
+* Talonflame
+* Espurr
+* Popplio
+* Pikipek
+* Trumbeak
+* Toucannon
+* Crabominable
+* Oricorio
+* Dewpider
+* Araquanid
+* Comfey
+* Bruxish
+* Grookey
+* Scorbunny
+* Sobble
+* Sinistea
+* Sinistea
+* Milcery
+* Duraludon
+* Kleavor
+* Rellor
+* Rabsca
+* Farigiraf
+
+Missing Forms (Blueberry):
+* Graveler (Alola)
+* Exeggutor (Alola)
+* Meowstic (Male)
+* Minior (Red)
+* Minior (Orange)
+* Minior (Green)
+* Minior (Blue)
+* Minior (Indigo)
+* Minior (Violet)
+* Deerling (Spring)
+* Deerling (Summer)
+* Deerling (Autumn)
+* Deerling (Winter)
+* Sawsbuck (Summer)
+* Sawsbuck (Autumn)
+* Sawsbuck (Winter)
