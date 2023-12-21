@@ -40,15 +40,11 @@ Missing Species (Blueberry):
 * Bulbasaur
 * Charmander
 * Squirtle
-* Sandshrew
-* Vulpix
 * Oddish
 * Gloom
 * Vileplume
 * Venonat
 * Venomoth
-* Diglett
-* Dugtrio
 * Tentacool
 * Tentacruel
 * Slowpoke
@@ -175,10 +171,14 @@ Missing Species (Blueberry):
 * Farigiraf
 
 Missing Forms (Blueberry):
+* Sandshrew (Alola)
+* Vulpix (Alola)
 * Graveler (Alola)
 * Exeggutor (Alola)
 * Grimer (Alola)
 * Muk (Alola)
+* Diglett (Alola)
+* Dugtrio (Alola)
 * Meowstic (Male)
 * Minior (Red)
 * Minior (Orange)
