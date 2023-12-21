@@ -57,8 +57,6 @@ Missing Species (Blueberry):
 * Dodrio
 * Seel
 * Dewgong
-* Grimer
-* Muk
 * Exeggutor
 * Hitmonlee
 * Hitmonchan
@@ -179,6 +177,8 @@ Missing Species (Blueberry):
 Missing Forms (Blueberry):
 * Graveler (Alola)
 * Exeggutor (Alola)
+* Grimer (Alola)
+* Muk (Alola)
 * Meowstic (Male)
 * Minior (Red)
 * Minior (Orange)
