@@ -72,10 +72,8 @@ Missing Species (Blueberry):
 * Girafarig
 * Snubbull
 * Granbull
-* Qwilfish
 * Scizor
 * Skarmory
-* Tyrogue
 * Hitmontop
 * Elekid
 * Magby
@@ -89,7 +87,6 @@ Missing Species (Blueberry):
 * Camerupt
 * Torkoal
 * Trapinch
-* Vibrava
 * Flygon
 * Swablu
 * Altaria
@@ -149,7 +146,6 @@ Missing Species (Blueberry):
 * Talonflame
 * Espurr
 * Popplio
-* Pikipek
 * Trumbeak
 * Toucannon
 * Crabominable
