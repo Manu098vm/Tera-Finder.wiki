@@ -37,155 +37,29 @@ Missing Forms (Kitakami):
 * Lycanrock Dusk
 
 Missing Species (Blueberry):
-* Bulbasaur
-* Charmander
-* Squirtle
-* Oddish
 * Gloom
 * Vileplume
-* Venonat
-* Venomoth
-* Tentacool
-* Tentacruel
-* Slowpoke
-* Magnemite
-* Magneton
-* Dodrio
-* Seel
-* Dewgong
-* Exeggutor
 * Hitmonlee
 * Hitmonchan
-* Rhydon
-* Horsea
-* Scyther
-* Electabuzz
-* Magmar
-* Tauros
-* Lapras
-* Porygon
-* Chikorita
-* Cyndaquil
-* Chinchou
-* Lanturn
-* Bellossom
-* Girafarig
-* Snubbull
-* Granbull
-* Scizor
-* Skarmory
 * Hitmontop
-* Elekid
-* Magby
-* Blissey
-* Slakoth
 * Vigoroth
-* Slaking
-* Plusle
-* Minun
 * Numel
 * Camerupt
-* Torkoal
-* Trapinch
-* Flygon
-* Swablu
 * Altaria
-* Zangoose
-* Seviper
-* Beldum
-* Metang
-* Chimchar
-* Piplup
 * Cranidos
 * Shieldon
 * Happiny
-* Finneon
-* Lumineon
-* Snover
-* Abomasnow
-* Snivy
-* Tepig
-* Oshawott
 * Blitzle
-* Zebstrika
-* Excadrill
-* Cottonee
-* Whimsicott
-* Sandile
-* Krokorok
-* Krookodile
-* Scrafty
-* Minccino
-* Cinccino
 * Gothita
 * Gothorita
 * Gothitelle
-* Duosion
-* Reuniclus
-* Alomomola
-* Joltik
-* Galvantula
 * Tynamo
 * Eelektrik
-* Eelektross
-* Axew
-* Fraxure
-* Cubchoo
-* Beartic
-* Golett
-* Golurk
-* Rufflet
-* Braviary
-* Vullaby
-* Mandibuzz
-* Chespin
-* Fennekin
-* Froakie
-* Fletchling
-* Fletchinder
-* Talonflame
-* Espurr
-* Popplio
-* Trumbeak
-* Toucannon
-* Crabominable
-* Oricorio
-* Dewpider
-* Araquanid
-* Comfey
 * Bruxish
-* Grookey
-* Scorbunny
-* Sobble
-* Sinistea
-* Sinistea
-* Milcery
-* Duraludon
 * Kleavor
-* Rellor
-* Rabsca
-* Farigiraf
 
 Missing Forms (Blueberry):
-* Sandshrew (Alola)
-* Vulpix (Alola)
-* Graveler (Alola)
-* Exeggutor (Alola)
-* Grimer (Alola)
-* Muk (Alola)
+* Sinistea (Masterpiece)
 * Diglett (Alola)
 * Dugtrio (Alola)
-* Meowstic (Male)
-* Minior (Red)
-* Minior (Orange)
-* Minior (Green)
-* Minior (Blue)
-* Minior (Indigo)
-* Minior (Violet)
-* Deerling (Spring)
-* Deerling (Summer)
-* Deerling (Autumn)
 * Deerling (Winter)
-* Sawsbuck (Summer)
-* Sawsbuck (Autumn)
-* Sawsbuck (Winter)
