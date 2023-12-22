@@ -55,6 +55,7 @@ Missing Species (Blueberry):
 * Gothitelle
 * Tynamo
 * Eelektrik
+* Oricorio
 * Bruxish
 * Kleavor
 
