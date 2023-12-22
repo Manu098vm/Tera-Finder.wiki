@@ -64,3 +64,4 @@ Missing Forms (Blueberry):
 * Diglett (Alola)
 * Dugtrio (Alola)
 * Deerling (Winter)
+* Oricorio (Any)
