@@ -37,31 +37,19 @@ Missing Forms (Kitakami):
 * Lycanrock Dusk
 
 Missing Species (Blueberry):
-* Gloom
-* Vileplume
 * Hitmonlee
 * Hitmonchan
 * Hitmontop
-* Vigoroth
-* Numel
 * Camerupt
 * Altaria
-* Cranidos
 * Shieldon
 * Happiny
-* Blitzle
-* Gothita
 * Gothorita
 * Gothitelle
-* Tynamo
-* Eelektrik
 * Oricorio
 * Bruxish
 * Kleavor
 
 Missing Forms (Blueberry):
-* Sinistea (Masterpiece)
-* Diglett (Alola)
 * Dugtrio (Alola)
-* Deerling (Winter)
 * Oricorio (Any)
