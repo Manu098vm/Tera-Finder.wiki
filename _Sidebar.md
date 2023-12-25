@@ -1,6 +1,8 @@
 - [Wiki Index](https://github.com/Manu098vm/Tera-Finder/wiki#general)
 - [General Guide](https://github.com/Manu098vm/Tera-Finder/wiki/General-Guide)
    * [Download](https://github.com/Manu098vm/Tera-Finder/wiki/Downloads)
+      * [Stable](https://github.com/Manu098vm/Tera-Finder/wiki/Downloads#stable-release-download)
+      * [CI/Dev Build](https://github.com/Manu098vm/Tera-Finder/wiki/Downloads#cidev-builds)
    * [Standalone Launcher](https://github.com/Manu098vm/Tera-Finder/wiki/Standalone-Launcher)
    * [PKHeX Plugin](https://github.com/Manu098vm/Tera-Finder/wiki/PKHeX-Plugin)
    * [Connection to Remote Device](https://github.com/Manu098vm/Tera-Finder/wiki/Connect-To-Remote-Device)
