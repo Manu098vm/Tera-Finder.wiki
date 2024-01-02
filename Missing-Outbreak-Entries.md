@@ -45,7 +45,6 @@ Missing Species (Blueberry):
 * Shieldon
 * Happiny
 * Gothitelle
-* Bruxish
 * Kleavor
 
 Missing Forms (Blueberry):
