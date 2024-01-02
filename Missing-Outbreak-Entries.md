@@ -44,12 +44,10 @@ Missing Species (Blueberry):
 * Altaria
 * Shieldon
 * Happiny
-* Gothorita
 * Gothitelle
-* Oricorio
 * Bruxish
 * Kleavor
 
 Missing Forms (Blueberry):
 * Dugtrio (Alola)
-* Oricorio (Any)
+* Oricorio (Baile, Pom-Pom, Sensu)
