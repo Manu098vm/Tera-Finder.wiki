@@ -46,5 +46,4 @@ Missing Species (Blueberry):
 * Kleavor
 
 Missing Forms (Blueberry):
-* Dugtrio (Alola)
 * Oricorio (Baile, Pom-Pom, Sensu)
