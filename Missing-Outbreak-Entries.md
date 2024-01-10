@@ -40,7 +40,6 @@ Missing Species (Blueberry):
 * Hitmonlee
 * Hitmonchan
 * Hitmontop
-* Camerupt
 * Happiny
 * Gothitelle
 * Kleavor
