@@ -20,7 +20,6 @@ Missing Species (Paldea):
 * Spewpa
 * Toxapex
 * Fomantis
-* Palossand
 * Sandaconda
 * Hattrem
 * Dolliv
