@@ -7,17 +7,14 @@ For contributions, join my [Discord server](https://discord.gg/F9nMfvw9sS) and d
 
 Missing Species (Paldea):
 * Muk
-* Pelipper
 * Cacturne
 * Hippowdon
 * Finneon
-* Lumineon
 * Petilil
 * Krokorok
 * Braviary
 * Volcarona
 * Talonflame
-* Spewpa
 * Toxapex
 * Fomantis
 * Sandaconda
