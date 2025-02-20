@@ -9,7 +9,6 @@ Missing Species (Paldea):
 * Muk
 * Cacturne
 * Hippowdon
-* Finneon
 * Petilil
 * Krokorok
 * Braviary
