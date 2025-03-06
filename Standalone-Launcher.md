@@ -8,4 +8,4 @@ Users can launch the `TeraFinder.Launcher.exe` executable to open the applicatio
 
 This is compatible only with Windows machines. Support for any other OS will not be provided.
 
- Ensure to have the [.NET Desktop Runtime 7.0](https://dotnet.microsoft.com/en-us/download/dotnet/7.0) freamwork installed in order to use the application.
+ Ensure to have the [.NET Desktop Runtime 9.0](https://dotnet.microsoft.com/en-us/download/dotnet/9.0) freamwork installed in order to use the application.
