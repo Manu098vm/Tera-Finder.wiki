@@ -28,7 +28,7 @@ Raids and Outbreaks are re-rolled every day. This means that if users were to ed
 ***
 
 ### **The Launcher does not start**:
-1. Ensure to have the latest NET Desktop Runtime 7.0. You can download it from [Here](https://dotnet.microsoft.com/en-us/download/dotnet/7.0). 
+1. Ensure to have the latest NET Desktop Runtime 9.0. You can download it from [Here](https://dotnet.microsoft.com/en-us/download/dotnet/9.0). 
 2. Launching the app from inside the zip might not work correctly. Please extract the files in a proper folder before launching the exe.
 3. Launching the app from a Cloud folder might not work correctly
 ***
