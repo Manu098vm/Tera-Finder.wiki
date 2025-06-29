@@ -10,6 +10,6 @@ In order to use the Plugin:
 - Create a `plugins` folder next to the PKHeX executable
 - Copy-paste the Tera-Finder dlls inside the `plugins` folder
 - Launch PKHeX.exe
-- Plugins features will be available under `Tools` -> `Tera Finder Plugin`
+- Plugins features will be available under `Tools` -> `Tera Finder Plugins`
 
-Ensure to have the [.NET Desktop Runtime 7.0](https://dotnet.microsoft.com/en-us/download/dotnet/7.0) freamwork installed in order to use the application.
+Ensure to have the [.NET Desktop Runtime 9.0](https://dotnet.microsoft.com/en-us/download/dotnet/9.0) freamwork installed in order to use the application.
