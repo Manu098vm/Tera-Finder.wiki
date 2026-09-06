@@ -21,8 +21,6 @@ Missing Species (Paldea):
 * Dolliv
 
 Missing Forms (Paldea):
-* Gastrodon West Sea
-* Gastrodon East Sea
 * Sawsbuck Spring Form
 * Sawsbuck Summer Form
 * Oricorio Pom-Pom Style
@@ -36,7 +34,6 @@ Missing Species (Blueberry):
 * Hitmonchan
 * Hitmontop
 * Gothitelle
-* Kleavor
 
 Missing Forms (Blueberry):
 * Oricorio (Baile, Pom-Pom, Sensu)
