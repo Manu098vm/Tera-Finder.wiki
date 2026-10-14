@@ -33,7 +33,6 @@ Missing Species (Blueberry):
 * Hitmonlee
 * Hitmonchan
 * Hitmontop
-* Gothitelle
 
 Missing Forms (Blueberry):
 * Oricorio (Baile, Pom-Pom, Sensu)
